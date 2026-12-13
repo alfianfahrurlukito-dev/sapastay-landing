@@ -8,6 +8,7 @@ const en = {
     pricing: "Pricing",
     faq: "FAQ",
     signIn: "Sign in",
+    signUp: "Sign up",
     tryDemo: "Try the demo",
   },
   hero: {
@@ -253,6 +254,7 @@ const id: Dict = {
     pricing: "Harga",
     faq: "FAQ",
     signIn: "Masuk",
+    signUp: "Daftar",
     tryDemo: "Coba demo",
   },
   hero: {

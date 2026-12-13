@@ -6,7 +6,7 @@ import HeroPhone from "@/components/HeroPhone";
 import DemoPhone from "@/components/DemoPhone";
 import Faq from "@/components/Faq";
 import { LanguageSwitch, useLang } from "@/components/I18n";
-import { TRIAL_DEMO_URL, SIGNUP_URL, APP_LOGIN_URL } from "@/lib/site";
+import { TRIAL_DEMO_URL, SIGNUP_URL, PORTAL_LOGIN_URL } from "@/lib/site";
 
 /* ---------- small inline icons (stroke, round caps) ---------- */
 function IconChat() {
@@ -89,11 +89,11 @@ export default function Home() {
           </nav>
           <div className="nav-actions">
             <LanguageSwitch />
-            <a className="btn btn--ghost btn--signin" href={APP_LOGIN_URL}>
+            <a className="btn btn--ghost btn--signin" href={PORTAL_LOGIN_URL}>
               {t.nav.signIn}
             </a>
-            <a className="btn btn--primary btn--nav" href={TRIAL_DEMO_URL}>
-              {t.nav.tryDemo}
+            <a className="btn btn--primary btn--nav" href={SIGNUP_URL}>
+              {t.nav.signUp}
             </a>
           </div>
         </div>

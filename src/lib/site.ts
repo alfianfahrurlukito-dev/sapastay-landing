@@ -16,6 +16,10 @@ export const SIGNUP_URL = "https://app.sapastay.ai.id/signup";
 /** Agency dashboard login on the app subdomain. */
 export const APP_LOGIN_URL = "https://app.sapastay.ai.id/login";
 
+/** Hotel portal finder on the app subdomain: hotel users enter their email
+ * and are taken to their own hotel portal to sign in. */
+export const PORTAL_LOGIN_URL = "https://app.sapastay.ai.id/portal-login";
+
 /**
  * The property used in the interactive demo. Its public Google Business
  * Profile listing is the source for the demo's price, booking and
