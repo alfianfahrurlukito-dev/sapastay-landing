@@ -1,0 +1,491 @@
+export type Lang = "en" | "id";
+
+const en = {
+  nav: {
+    how: "How it works",
+    demo: "Try the demo",
+    features: "Features",
+    pricing: "Pricing",
+    faq: "FAQ",
+    signIn: "Sign in",
+    tryDemo: "Try the demo",
+  },
+  hero: {
+    eyebrow: "WhatsApp answers for boutique hotels, villas & resorts",
+    titleA: "Warm welcomes,",
+    titleEm: "every stay.",
+    sub: "sapastay answers your guests on WhatsApp — from your own property details: directions, facilities, policies and your booking link. And the moment a human is needed, your team takes over.",
+    ctaDemo: "Try the live demo",
+    ctaHow: "See how it works",
+    points: [
+      "Answers from your profile — never invented",
+      "A person takes over whenever asked",
+      "No new app for your guests",
+    ],
+    floatTop: "Answered from your profile",
+    floatBottom: "Your team can take over anytime",
+    phone: {
+      headerSub: "online · assisted by sapastay",
+      day: "This evening",
+      g1: "Hi! Where are you located — and is there parking?",
+      a1: "Hello, good evening! We are on Jl. Raya Ubud No. 8, with free parking for three cars right out front.",
+      pinName: "Villa Arunika",
+      pinAddr: "Jl. Raya Ubud No. 8 · open in Maps",
+      pinChip: "Book direct",
+      g2: "Perfect. Can we check in around 9 pm?",
+      a2: "Of course — your key will be ready at reception. See you at the gate!",
+      note: "Guests can type “admin” anytime to reach your team.",
+    },
+  },
+  marquee: [
+    "Locations & directions",
+    "Check-in questions",
+    "Facilities & policies",
+    "Booking links",
+    "Local recommendations",
+    "Late arrivals",
+    "Extra nights",
+    "Airport pickups",
+  ],
+  how: {
+    titleA: "A warm welcome, in",
+    titleEm: "three steps",
+    lede: "Your guests already know how to message you. sapastay simply makes sure every message gets a considered reply.",
+    steps: [
+      {
+        title: "Guests say hello on WhatsApp",
+        text: "They message your usual business number — asking about parking, check-in, breakfast, or what to do nearby. No app to install, nothing new to learn.",
+      },
+      {
+        title: "sapastay answers from your profile",
+        text: "Replies are written from the details you provide: your location pin, facilities, house policies and booking link. If it isn’t in your profile, sapastay doesn’t guess.",
+      },
+      {
+        title: "Your team takes over, anytime",
+        text: "When a guest asks for a person — or the question needs one — the conversation passes to your staff, with the full context attached.",
+      },
+    ],
+  },
+  demo: {
+    titleA: "Try it the way a",
+    titleEm: "guest would",
+    lede: "Watch a full guest conversation, the way it happens on WhatsApp. This illustrative chat uses Anathera Resort Kuta’s public Google listing — on your property, every answer comes from your profile instead.",
+    headerSub: "online · assisted by sapastay",
+    aria: "Live chat demo: a guest asks about the nightly price, how to book, and the location — and sapastay answers each time.",
+    note: "Every answer is written from the property’s own profile — never invented. When something is outside that profile, sapastay brings your team in.",
+    bullets: [
+      "Live prices from the Google listing",
+      "Booking at the best available price",
+      "Location pin inside the reply",
+    ],
+    conversation: [
+      { from: "guest", text: "Hi! How much is it per night?" },
+      {
+        from: "sapastay",
+        text: "Hello! On our Google listing, rooms start from around Rp551,000 per night, depending on dates and room type. Tap below to see live prices.",
+        chip: "See live prices on Google",
+      },
+      { from: "guest", text: "Great — where can I book?" },
+      {
+        from: "sapastay",
+        text: "You can book through Google below — it shows the lowest available price across our booking partners right now.",
+        chip: "Book at the best price on Google",
+      },
+      { from: "guest", text: "And where are you located?" },
+      {
+        from: "sapastay",
+        text: "We’re in Kuta, Bali, close to Waterbom Bali and Kuta Beach. Here’s our pin:",
+        pinAddr: "Kuta, Bali · open in Google Maps",
+        chip: "Open in Google Maps",
+      },
+      { from: "guest", text: "Perfect, thank you!" },
+      {
+        from: "sapastay",
+        text: "You’re welcome! Type “admin” anytime if you’d like to speak with our team.",
+      },
+    ],
+  },
+  features: {
+    titleA: "Calm software for a",
+    titleEm: "busy welcome desk",
+    lede: "Everything sapastay says is traceable to something you told it. That restraint is the feature.",
+    big: {
+      title: "Property-true answers",
+      text: "sapastay replies from your own profile — address, maps link, facilities, policies, prices you choose to share — and falls back to your booking link or your team when something is unknown. It never invents a room rate or a vacant date.",
+      ticks: [
+        "Maps pin inside location replies",
+        "Booking link, word-for-word as you set it",
+        "Honest fallback when data is missing",
+      ],
+      snippetIn: "Where exactly are you?",
+      snippetOut: "On Jl. Raya Ubud No. 8 — here is our pin.",
+    },
+    mist: {
+      title: "Location, in one tap",
+      text: "Addresses are easy to miss in a chat thread. sapastay sends your Maps pin with the reply, so arrivals start at your gate — not three streets early.",
+    },
+    sand: {
+      title: "PMS-connected, when you are",
+      text: "Running a PMS or channel manager? sapastay can check live availability. Not connected? It simply shares your booking link — gracefully.",
+    },
+    cream: {
+      title: "A person, on request",
+      text: "One word from the guest and the conversation is yours — with context, not a cold start. Automation handles the repetitive; people handle the personal.",
+    },
+    coral: {
+      title: "Nothing to install, nothing to learn",
+      text: "Guests stay in WhatsApp — the app they open every day. Your team keeps working in one shared inbox. sapastay sits quietly in between, answering the everyday so your people can be present for the moments that matter.",
+    },
+  },
+  owners: {
+    titleA: "Your team stays",
+    titleEm: "in control",
+    text: "sapastay is a considerate colleague, not a replacement. You decide what it may answer, in what tone — and your staff can step in at any point, in any conversation.",
+    bullets: [
+      "Human takeover the moment a guest asks",
+      "Answers only from the profile you approve",
+      "Booking links and maps, exactly as you set them",
+      "Optional live availability via your PMS",
+    ],
+    inboxTitle: "Your inbox",
+    inboxSub: "Illustrative",
+    aria: "Illustrative inbox",
+    rows: [
+      { q: "“Can we add an extra bed for our daughter?”", status: "Answered by sapastay", kind: "answered" },
+      { q: "“Our flight is delayed — please keep the villa ready.”", status: "With your team", kind: "human" },
+      { q: "“Found you! Booking for two nights this Friday.”", status: "Booking link sent", kind: "booking" },
+    ],
+  },
+  pricing: {
+    titleA: "Simple pricing,",
+    titleEm: "per property.",
+    lede: "One monthly price for each property you welcome. Every plan includes AI credit every month; replies beyond it simply draw on your top-up wallet. Meta's per-message WhatsApp fees are billed by Meta directly to your business account — never on our invoice.",
+    essential: {
+      name: "Essential",
+      price: "Rp199,000",
+      per: "per month, per property",
+      blurb: "For villas and small properties answering everyday guest questions.",
+      features: [
+        "Answers from your property profile, in WhatsApp",
+        "Rp50,000 AI credit included, monthly",
+        "Booking link and Maps pin inside replies",
+        "Shared inbox — your team takes over anytime",
+        "Wallet top-up anytime for extra replies",
+      ],
+      excluded: "Live PMS availability not included",
+      cta: "Try the demo",
+    },
+    complete: {
+      name: "Complete",
+      badge: "With PMS",
+      price: "Rp299,000",
+      per: "per month, per property",
+      blurb: "Everything in Essential, plus live availability from your PMS.",
+      features: [
+        "Everything in Essential",
+        "Rp100,000 AI credit included, monthly",
+        "Live room availability from your PMS or channel manager",
+        "One-time PMS setup: Rp250,000",
+        "Honest fallback to your booking link when the PMS is unavailable",
+      ],
+      cta: "Try the demo",
+    },
+    notes: [
+      "WhatsApp message fees: Meta bills your business account directly per delivered message (the first 1,000 service messages per number each month are free). Rates follow the guest's country and can change when Meta updates them.",
+      "Included AI credit resets each billing period and doesn't roll over. Extra replies draw on your wallet at the model's actual cost.",
+      "First Complete month: Rp549,000 (Rp299,000 + Rp250,000 one-time PMS setup). Custom PMS integrations are quoted separately.",
+    ],
+  },
+  faq: {
+    titleA: "Asked,",
+    titleEm: "answered",
+    lede: "The questions owners ask us most — answered the way sapastay would: plainly, and without guessing.",
+    sideTitle: "Still curious?",
+    sideText: "The fastest way to understand sapastay is to watch it answer a guest.",
+    items: [
+      {
+        q: "Does sapastay replace my front desk team?",
+        a: "No — it supports them. sapastay handles the questions it can answer from your property profile, and hands the conversation to your team the moment a guest asks for a person, or the question goes beyond what you have told it. Your staff stays in control.",
+      },
+      {
+        q: "Do guests need to install anything?",
+        a: "No. Guests simply message your business WhatsApp number as they already do. There is no new app to download and no account to create.",
+      },
+      {
+        q: "Where do the answers come from?",
+        a: "From your property profile: your location and Maps link, facilities, policies, booking link, and — when connected — room availability from your PMS. If the answer is not in your profile, sapastay says so and brings in your team instead of guessing.",
+      },
+      {
+        q: "What if we don’t use a PMS or channel manager?",
+        a: "That’s fine. sapastay shares your booking link and answers everyday questions about your property. Live availability is an optional add-on for properties that run a PMS.",
+      },
+      {
+        q: "Can we change how sapastay speaks?",
+        a: "Yes. Your profile sets the tone and the details — how formal, which languages you welcome guests in, and exactly what your team wants answered automatically versus handled personally.",
+      },
+    ],
+  },
+  cta: {
+    titleA: "Give every guest a",
+    titleEm: "warm welcome.",
+    text: "Start with a conversation. sapastay handles the everyday questions on WhatsApp — your team handles the moments guests will remember.",
+    primary: "Try the live demo",
+    secondary: "See how it works",
+  },
+  footer: {
+    fine: "sapastay · WhatsApp answers for boutique hotels, villas & resorts.",
+  },
+  login: {
+    title: "Owner sign-in is coming soon",
+    text: "We are putting the finishing touches on owner accounts. For now, explore the live demo — your guests’ first warm welcome is already planned.",
+    back: "Back to home",
+    cta: "Try the live demo",
+  },
+};
+
+export type Dict = typeof en;
+
+const id: Dict = {
+  nav: {
+    how: "Cara kerja",
+    demo: "Coba demo",
+    features: "Fitur",
+    pricing: "Harga",
+    faq: "FAQ",
+    signIn: "Masuk",
+    tryDemo: "Coba demo",
+  },
+  hero: {
+    eyebrow: "Jawaban WhatsApp untuk hotel butik, villa & resor",
+    titleA: "Sambutan hangat,",
+    titleEm: "di setiap inap.",
+    sub: "sapastay menjawab tamu Anda di WhatsApp — dari detail properti Anda sendiri: petunjuk lokasi, fasilitas, kebijakan, dan link booking Anda. Begitu tamu butuh manusia, tim Anda yang mengambil alih.",
+    ctaDemo: "Coba demo langsung",
+    ctaHow: "Lihat cara kerjanya",
+    points: [
+      "Jawaban dari profil Anda — tidak pernah mengarang",
+      "Manusia mengambil alih kapan pun diminta",
+      "Tanpa aplikasi baru untuk tamu Anda",
+    ],
+    floatTop: "Dijawab dari profil Anda",
+    floatBottom: "Tim Anda bisa mengambil alih kapan saja",
+    phone: {
+      headerSub: "online · dibantu sapastay",
+      day: "Malam ini",
+      g1: "Halo! Lokasinya di mana — dan ada parkir?",
+      a1: "Halo, selamat malam! Kami di Jl. Raya Ubud No. 8, dengan parkir gratis untuk tiga mobil tepat di depan gerbang.",
+      pinName: "Villa Arunika",
+      pinAddr: "Jl. Raya Ubud No. 8 · buka di Maps",
+      pinChip: "Booking langsung",
+      g2: "Sempurna. Bisa check-in sekitar jam 9 malam?",
+      a2: "Tentu — kunci Anda akan siap di resepsionis. Sampai jumpa di gerbang!",
+      note: "Tamu bisa mengetik “admin” kapan saja untuk terhubung dengan tim Anda.",
+    },
+  },
+  marquee: [
+    "Petunjuk lokasi & arah",
+    "Pertanyaan check-in",
+    "Fasilitas & kebijakan",
+    "Link booking",
+    "Rekomendasi lokal",
+    "Kedatangan malam",
+    "Tambah malam inap",
+    "Jemputan bandara",
+  ],
+  how: {
+    titleA: "Sambutan hangat, dalam",
+    titleEm: "tiga langkah",
+    lede: "Tamu Anda sudah tahu cara menghubungi Anda. sapastay memastikan setiap pesan mendapat balasan yang bijak dan hangat.",
+    steps: [
+      {
+        title: "Tamu menyapa lewat WhatsApp",
+        text: "Mereka mengirim pesan ke nomor bisnis Anda yang biasa — menanyakan parkir, check-in, sarapan, atau tempat terdekat. Tanpa aplikasi baru, tanpa hal baru untuk dipelajari.",
+      },
+      {
+        title: "sapastay menjawab dari profil Anda",
+        text: "Balasan ditulis dari detail yang Anda berikan: pin lokasi, fasilitas, kebijakan, dan link booking Anda. Jika tidak ada di profil Anda, sapastay tidak menebak.",
+      },
+      {
+        title: "Tim Anda mengambil alih, kapan saja",
+        text: "Saat tamu meminta manusia — atau pertanyaannya memang butuh manusia — percakapan beralih ke staf Anda, lengkap dengan konteksnya.",
+      },
+    ],
+  },
+  demo: {
+    titleA: "Coba seperti",
+    titleEm: "tamu Anda",
+    lede: "Tonton percakapan tamu utuh, seperti yang terjadi di WhatsApp. Contoh chat ilustratif ini memakai listing Google publik Anathera Resort Kuta — di properti Anda, setiap jawaban berasal dari profil Anda sendiri.",
+    headerSub: "online · dibantu sapastay",
+    aria: "Demo live chat: tamu bertanya soal harga per malam, cara booking, dan lokasi — dan sapastay menjawab setiap kali.",
+    note: "Setiap jawaban ditulis dari profil properti itu sendiri — tidak pernah dikarang. Jika ada hal di luar profil, sapastay menghadirkan tim Anda.",
+    bullets: [
+      "Harga live dari listing Google",
+      "Booking dengan harga terbaik yang tersedia",
+      "Pin lokasi di dalam balasan",
+    ],
+    conversation: [
+      { from: "guest", text: "Halo! Harga per malam berapa?" },
+      {
+        from: "sapastay",
+        text: "Halo! Di listing Google kami, kamar mulai dari sekitar Rp551.000 per malam, tergantung tanggal dan tipe kamar. Ketuk di bawah untuk melihat harga live.",
+        chip: "Lihat harga live di Google",
+      },
+      { from: "guest", text: "Siap — saya bisa booking di mana?" },
+      {
+        from: "sapastay",
+        text: "Anda bisa booking lewat Google di bawah ini — di sana ditampilkan harga termurah yang tersedia dari mitra booking kami saat ini.",
+        chip: "Booking dengan harga termurah di Google",
+      },
+      { from: "guest", text: "Lalu lokasinya di mana?" },
+      {
+        from: "sapastay",
+        text: "Kami di Kuta, Bali — dekat Waterbom Bali dan Pantai Kuta. Ini pin kami:",
+        pinAddr: "Kuta, Bali · buka di Google Maps",
+        chip: "Buka di Google Maps",
+      },
+      { from: "guest", text: "Sempurna, terima kasih!" },
+      {
+        from: "sapastay",
+        text: "Sama-sama! Ketik “admin” kapan saja jika Anda ingin berbicara dengan tim kami.",
+      },
+    ],
+  },
+  features: {
+    titleA: "Software yang tenang untuk",
+    titleEm: "meja sambut yang sibuk",
+    lede: "Semua yang dikatakan sapastay bisa dilacak ke sesuatu yang Anda beri tahu. Keterbatasan itulah fiturnya.",
+    big: {
+      title: "Jawaban yang setia pada properti Anda",
+      text: "sapastay membalas dari profil Anda sendiri — alamat, link Maps, fasilitas, kebijakan, harga yang Anda pilih untuk dibagikan — dan beralih ke link booking atau tim Anda saat ada yang belum diketahui. Ia tidak pernah mengarang tarif kamar atau tanggal kosong.",
+      ticks: [
+        "Pin Maps di dalam balasan lokasi",
+        "Link booking, kata demi kata seperti yang Anda atur",
+        "Fallback yang jujur saat data tidak ada",
+      ],
+      snippetIn: "Lokasinya tepatnya di mana?",
+      snippetOut: "Di Jl. Raya Ubud No. 8 — ini pin kami.",
+    },
+    mist: {
+      title: "Lokasi, dalam satu ketukan",
+      text: "Alamat mudah terlewat di tengah utas chat. sapastay mengirim pin Maps Anda bersama balasannya, jadi kedatangan mulai dari gerbang Anda — bukan tiga jalan sebelumnya.",
+    },
+    sand: {
+      title: "Terhubung ke PMS, jika Anda menggunakannya",
+      text: "Menggunakan PMS atau channel manager? sapastay bisa mengecek ketersediaan live. Belum terhubung? Ia cukup membagikan link booking Anda — dengan graceful.",
+    },
+    cream: {
+      title: "Manusia, saat diminta",
+      text: "Satu kata dari tamu dan percakapan menjadi milik Anda — dengan konteks, bukan mulai dari nol. Otomatisasi menangani yang berulang; manusia menangani yang personal.",
+    },
+    coral: {
+      title: "Tanpa instalasi, tanpa pembelajaran baru",
+      text: "Tamu tetap di WhatsApp — aplikasi yang mereka buka setiap hari. Tim Anda tetap bekerja di satu inbox bersama. sapastay diam-diam berada di tengahnya, menjawab hal sehari-hari agar orang-orang Anda bisa hadir untuk momen yang berkesan.",
+    },
+  },
+  owners: {
+    titleA: "Tim Anda tetap",
+    titleEm: "memegang kendali",
+    text: "sapastay adalah rekan yang bijaksana, bukan pengganti. Anda yang memutuskan apa yang boleh dijawab dan dengan nada seperti apa — staf Anda bisa masuk kapan saja, di percakapan mana pun.",
+    bullets: [
+      "Pengambilalihan manusia saat tamu meminta",
+      "Jawaban hanya dari profil yang Anda setujui",
+      "Link booking dan Maps, persis seperti yang Anda atur",
+      "Ketersediaan live opsional lewat PMS Anda",
+    ],
+    inboxTitle: "Inbox Anda",
+    inboxSub: "Ilustrasi",
+    aria: "Inbox ilustrasi",
+    rows: [
+      { q: "“Bisa tambah tempat tidur untuk anak perempuan kami?”", status: "Dijawab sapastay", kind: "answered" },
+      { q: "“Penerbangan kami tertunda — tolong siapkan villanya.”", status: "Bersama tim Anda", kind: "human" },
+      { q: "“Ketemu! Booking dua malam Jumat ini.”", status: "Link booking terkirim", kind: "booking" },
+    ],
+  },
+  pricing: {
+    titleA: "Harga sederhana,",
+    titleEm: "per properti.",
+    lede: "Satu harga bulanan untuk setiap properti yang Anda sambut. Setiap paket sudah termasuk kredit AI setiap bulan; balasan selebihnya memakai saldo wallet top-up Anda. Biaya pesan WhatsApp dari Meta ditagih Meta langsung ke akun bisnis Anda — tidak pernah muncul di invoice kami.",
+    essential: {
+      name: "Esensial",
+      price: "Rp199.000",
+      per: "per bulan, per properti",
+      blurb: "Untuk villa dan properti kecil yang menjawab pertanyaan tamu sehari-hari.",
+      features: [
+        "Jawaban dari profil properti Anda, di WhatsApp",
+        "Kredit AI Rp50.000 termasuk, setiap bulan",
+        "Link booking dan pin Maps di dalam balasan",
+        "Inbox bersama — tim Anda mengambil alih kapan saja",
+        "Top-up wallet kapan saja untuk balasan tambahan",
+      ],
+      excluded: "Ketersediaan live dari PMS tidak termasuk",
+      cta: "Coba demo",
+    },
+    complete: {
+      name: "Lengkap",
+      badge: "Dengan PMS",
+      price: "Rp299.000",
+      per: "per bulan, per properti",
+      blurb: "Semua di Esensial, plus ketersediaan live dari PMS Anda.",
+      features: [
+        "Semua yang ada di Esensial",
+        "Kredit AI Rp100.000 termasuk, setiap bulan",
+        "Ketersediaan kamar live dari PMS atau channel manager Anda",
+        "Setup PMS one-time: Rp250.000",
+        "Fallback jujur ke link booking saat PMS tidak tersedia",
+      ],
+      cta: "Coba demo",
+    },
+    notes: [
+      "Biaya pesan WhatsApp: Meta menagih akun bisnis Anda langsung per pesan yang terkirim (1.000 service message pertama per nomor setiap bulan gratis). Tarif mengikuti negara tamu dan bisa berubah saat Meta memperbaruinya.",
+      "Kredit AI termasuk reset setiap periode dan tidak terbawa ke periode berikutnya. Balasan tambahan memakai wallet Anda sebesar biaya model yang sebenarnya.",
+      "Bulan pertama Lengkap: Rp549.000 (Rp299.000 + Rp250.000 setup PMS one-time). Integrasi PMS custom dikutip terpisah.",
+    ],
+  },
+  faq: {
+    titleA: "Ditanya,",
+    titleEm: "dijawab",
+    lede: "Pertanyaan yang paling sering diajukan pemilik kepada kami — dijawab seperti sapastay: lugas, dan tanpa menebak.",
+    sideTitle: "Masih penasaran?",
+    sideText: "Cara tercepat memahami sapastay adalah melihatnya menjawab tamu.",
+    items: [
+      {
+        q: "Apakah sapastay menggantikan tim front desk kami?",
+        a: "Tidak — ia mendukung mereka. sapastay menangani pertanyaan yang bisa dijawab dari profil properti Anda, dan menyerahkan percakapan kepada tim Anda saat tamu meminta manusia, atau pertanyaannya melampaui yang Anda beri tahu. Kendali tetap di staf Anda.",
+      },
+      {
+        q: "Apakah tamu perlu menginstal sesuatu?",
+        a: "Tidak. Tamu cukup mengirim pesan ke nomor WhatsApp bisnis Anda seperti biasanya. Tidak ada aplikasi baru yang diunduh dan tidak ada akun yang dibuat.",
+      },
+      {
+        q: "Jawaban-jawaban itu berasal dari mana?",
+        a: "Dari profil properti Anda: lokasi dan link Maps, fasilitas, kebijakan, link booking, dan — bila terhubung — ketersediaan kamar dari PMS Anda. Jika jawabannya tidak ada di profil Anda, sapastay mengatakannya dan menghadirkan tim Anda alih-alih menebak.",
+      },
+      {
+        q: "Bagaimana jika kami tidak memakai PMS atau channel manager?",
+        a: "Tidak masalah. sapastay membagikan link booking Anda dan menjawab pertanyaan sehari-hari tentang properti Anda. Ketersediaan live adalah tambahan opsional untuk properti yang menjalankan PMS.",
+      },
+      {
+        q: "Bisakah kami mengatur cara sapastay berbicara?",
+        a: "Bisa. Profil Anda yang menetapkan nada dan detailnya — seberapa formal, bahasa apa saja untuk menyambut tamu, dan persis hal mana yang tim Anda ingin dijawab otomatis versus ditangani secara personal.",
+      },
+    ],
+  },
+  cta: {
+    titleA: "Beri setiap tamu",
+    titleEm: "sambutan hangat.",
+    text: "Mulai dari sebuah percakapan. sapastay menangani pertanyaan sehari-hari di WhatsApp — tim Anda menangani momen yang akan diingat tamu.",
+    primary: "Coba demo langsung",
+    secondary: "Lihat cara kerjanya",
+  },
+  footer: {
+    fine: "sapastay · Jawaban WhatsApp untuk hotel butik, villa & resor.",
+  },
+  login: {
+    title: "Masuk pemilik segera hadir",
+    text: "Kami sedang menyelesaikan akun pemilik. Sementara itu, jelajahi demo langsungnya — sambutan hangat pertama tamu Anda sudah direncanakan.",
+    back: "Kembali ke beranda",
+    cta: "Coba demo langsung",
+  },
+};
+
+export const dict: Record<Lang, Dict> = { en, id };

@@ -1,0 +1,437 @@
+"use client";
+
+import Logo from "@/components/Logo";
+import Reveal from "@/components/Reveal";
+import HeroPhone from "@/components/HeroPhone";
+import DemoPhone from "@/components/DemoPhone";
+import Faq from "@/components/Faq";
+import { LanguageSwitch, useLang } from "@/components/I18n";
+import { TRIAL_DEMO_URL, SIGNUP_URL, APP_LOGIN_URL } from "@/lib/site";
+
+/* ---------- small inline icons (stroke, round caps) ---------- */
+function IconChat() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+    </svg>
+  );
+}
+function IconBook() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+      <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+    </svg>
+  );
+}
+function IconHand() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+      <circle cx="9" cy="7" r="4" />
+      <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+      <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+    </svg>
+  );
+}
+function IconPin() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+      <circle cx="12" cy="10" r="3" />
+    </svg>
+  );
+}
+function IconCalendar() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <rect x="3" y="4" width="18" height="18" rx="4" />
+      <path d="M16 2v4M8 2v4M3 10h18" />
+    </svg>
+  );
+}
+function IconShield() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+      <path d="m9 12 2 2 4-4" />
+    </svg>
+  );
+}
+function IconCheck() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="check-icon">
+      <path d="M20 6 9 17l-5-5" />
+    </svg>
+  );
+}
+
+const STEP_ICONS = [IconChat, IconBook, IconHand];
+
+export default function Home() {
+  const { t } = useLang();
+  const year = new Date().getFullYear();
+
+  return (
+    <>
+      {/* ---------------- NAV ---------------- */}
+      <header className="site-nav">
+        <div className="wrap nav-inner">
+          <a href="#top" aria-label="sapastay home">
+            <Logo />
+          </a>
+          <nav className="nav-links" aria-label="Primary">
+            <a href="#how">{t.nav.how}</a>
+            <a href="#demo">{t.nav.demo}</a>
+            <a href="#features">{t.nav.features}</a>
+            <a href="#pricing">{t.nav.pricing}</a>
+            <a href="#faq">{t.nav.faq}</a>
+          </nav>
+          <div className="nav-actions">
+            <LanguageSwitch />
+            <a className="btn btn--ghost btn--signin" href={APP_LOGIN_URL}>
+              {t.nav.signIn}
+            </a>
+            <a className="btn btn--primary btn--nav" href={TRIAL_DEMO_URL}>
+              {t.nav.tryDemo}
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <main id="top">
+        {/* ---------------- HERO ---------------- */}
+        <section className="hero">
+          <div className="hero-arches" aria-hidden="true">
+            <span className="arch-ring arch-ring--one" />
+            <span className="arch-ring arch-ring--two" />
+            <span className="hero-sun" />
+          </div>
+          <div className="wrap hero-grid">
+            <div className="hero-copy">
+              <p className="hero-rise" style={{ animationDelay: ".05s" }}>
+                <span className="live-dot" aria-hidden="true" />
+                {t.hero.eyebrow}
+              </p>
+              <h1 className="hero-rise" style={{ animationDelay: ".15s" }}>
+                {t.hero.titleA}
+                <br />
+                <em>{t.hero.titleEm}</em>
+              </h1>
+              <p className="hero-sub hero-rise" style={{ animationDelay: ".25s" }}>
+                {t.hero.sub}
+              </p>
+              <div className="hero-ctas hero-rise" style={{ animationDelay: ".35s" }}>
+                <a className="btn btn--primary" href={TRIAL_DEMO_URL}>
+                  {t.hero.ctaDemo}
+                </a>
+                <a className="btn btn--ghost" href="#how">
+                  {t.hero.ctaHow}
+                </a>
+              </div>
+              <ul className="hero-points hero-rise" style={{ animationDelay: ".45s" }}>
+                {t.hero.points.map((point) => (
+                  <li key={point}><IconCheck /> {point}</li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="hero-visual hero-rise" style={{ animationDelay: ".3s" }}>
+              <div className="float-card float-card--top" aria-hidden="true">
+                <span className="float-icon"><IconCheck /></span>
+                <span>{t.hero.floatTop}</span>
+              </div>
+              <HeroPhone />
+              <div className="float-card float-card--bottom" aria-hidden="true">
+                <span className="float-icon float-icon--coral"><IconHand /></span>
+                <span>{t.hero.floatBottom}</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* ---------------- MARQUEE ---------------- */}
+        <div className="marquee" aria-hidden="true">
+          <div className="marquee-track">
+            {[0, 1].map((dup) => (
+              <span className="marquee-group" key={dup}>
+                {t.marquee.map((item) => (
+                  <span className="marquee-item" key={`${dup}-${item}`}>
+                    {item}
+                    <i className="marquee-dot" />
+                  </span>
+                ))}
+              </span>
+            ))}
+          </div>
+        </div>
+
+        {/* ---------------- HOW IT WORKS ---------------- */}
+        <section className="section" id="how">
+          <div className="wrap">
+            <Reveal>
+              <h2 className="section-title">
+                {t.how.titleA} <em>{t.how.titleEm}</em>
+              </h2>
+              <p className="section-lede">{t.how.lede}</p>
+            </Reveal>
+            <div className="steps">
+              {t.how.steps.map((step, i) => {
+                const Icon = STEP_ICONS[i];
+                return (
+                  <Reveal delay={i * 120} key={step.title}>
+                    <article className="step-card">
+                      <span className="step-num">{i + 1}</span>
+                      <span className="step-icon"><Icon /></span>
+                      <h3>{step.title}</h3>
+                      <p>{step.text}</p>
+                    </article>
+                  </Reveal>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+
+        {/* ---------------- INTERACTIVE DEMO ---------------- */}
+        <section className="section section--sand" id="demo">
+          <div className="wrap">
+            <Reveal>
+              <h2 className="section-title">
+                {t.demo.titleA} <em>{t.demo.titleEm}</em>
+              </h2>
+              <p className="section-lede">{t.demo.lede}</p>
+            </Reveal>
+            <Reveal delay={120}>
+              <DemoPhone />
+            </Reveal>
+          </div>
+        </section>
+
+        {/* ---------------- FEATURES ---------------- */}
+        <section className="section" id="features">
+          <div className="wrap">
+            <Reveal>
+              <h2 className="section-title">
+                {t.features.titleA} <em>{t.features.titleEm}</em>
+              </h2>
+              <p className="section-lede">{t.features.lede}</p>
+            </Reveal>
+
+            <div className="bento">
+              <Reveal className="bento-big">
+                <article className="feature feature--forest">
+                  <span className="feature-icon"><IconBook /></span>
+                  <h3>{t.features.big.title}</h3>
+                  <p>{t.features.big.text}</p>
+                  <ul className="feature-ticks">
+                    {t.features.big.ticks.map((tick) => (
+                      <li key={tick}><IconCheck /> {tick}</li>
+                    ))}
+                  </ul>
+                  <div className="feature-snippet" aria-hidden="true">
+                    <span className="bubble in">{t.features.big.snippetIn}</span>
+                    <span className="bubble out">
+                      <span className="who">sapastay</span>
+                      {t.features.big.snippetOut}
+                    </span>
+                  </div>
+                </article>
+              </Reveal>
+
+              <Reveal delay={100} className="area-mist">
+                <article className="feature feature--mist">
+                  <span className="feature-icon"><IconPin /></span>
+                  <h3>{t.features.mist.title}</h3>
+                  <p>{t.features.mist.text}</p>
+                </article>
+              </Reveal>
+
+              <Reveal delay={180} className="area-sand">
+                <article className="feature feature--sand">
+                  <span className="feature-icon"><IconCalendar /></span>
+                  <h3>{t.features.sand.title}</h3>
+                  <p>{t.features.sand.text}</p>
+                </article>
+              </Reveal>
+
+              <Reveal delay={120} className="area-cream">
+                <article className="feature feature--cream">
+                  <span className="feature-icon"><IconHand /></span>
+                  <h3>{t.features.cream.title}</h3>
+                  <p>{t.features.cream.text}</p>
+                </article>
+              </Reveal>
+
+              <Reveal delay={200} className="bento-wide">
+                <article className="feature feature--coral">
+                  <span className="feature-icon"><IconShield /></span>
+                  <h3>{t.features.coral.title}</h3>
+                  <p>{t.features.coral.text}</p>
+                </article>
+              </Reveal>
+            </div>
+          </div>
+        </section>
+
+        {/* ---------------- FOR OWNERS ---------------- */}
+        <section className="section" id="owners" style={{ paddingTop: 0 }}>
+          <div className="wrap">
+            <Reveal>
+              <div className="owners-panel">
+                <div className="owners-copy">
+                  <h2>
+                    {t.owners.titleA} <em>{t.owners.titleEm}</em>
+                  </h2>
+                  <p>{t.owners.text}</p>
+                  <ul className="owners-list">
+                    {t.owners.bullets.map((bullet) => (
+                      <li key={bullet}><IconCheck /> {bullet}</li>
+                    ))}
+                  </ul>
+                </div>
+                <div className="inbox" aria-label={t.owners.aria}>
+                  <div className="inbox-head">
+                    <span>{t.owners.inboxTitle}</span>
+                    <span className="inbox-sub">{t.owners.inboxSub}</span>
+                  </div>
+                  {t.owners.rows.map((row) => (
+                    <div className="inbox-row" key={row.q}>
+                      <p>{row.q}</p>
+                      <span className={`status status--${row.kind}`}>{row.status}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </Reveal>
+          </div>
+        </section>
+
+        {/* ---------------- PRICING ---------------- */}
+        <section className="section" id="pricing" style={{ paddingTop: 0 }}>
+          <div className="wrap">
+            <Reveal>
+              <h2 className="section-title">
+                {t.pricing.titleA} <em>{t.pricing.titleEm}</em>
+              </h2>
+              <p className="section-lede">{t.pricing.lede}</p>
+            </Reveal>
+            <div className="pricing-grid">
+              <Reveal>
+                <article className="pricing-card">
+                  <h3>{t.pricing.essential.name}</h3>
+                  <p className="pricing-blurb">{t.pricing.essential.blurb}</p>
+                  <p className="pricing-price">
+                    <span className="pricing-amount">{t.pricing.essential.price}</span>
+                    <span className="pricing-per">{t.pricing.essential.per}</span>
+                  </p>
+                  <ul className="pricing-features">
+                    {t.pricing.essential.features.map((feature) => (
+                      <li key={feature}><IconCheck /> {feature}</li>
+                    ))}
+                  </ul>
+                  <p className="pricing-excluded">{t.pricing.essential.excluded}</p>
+                  <a className="btn btn--primary pricing-cta" href={SIGNUP_URL}>
+                    {t.pricing.essential.cta}
+                  </a>
+                </article>
+              </Reveal>
+              <Reveal delay={120}>
+                <article className="pricing-card pricing-card--featured">
+                  <span className="pricing-badge">{t.pricing.complete.badge}</span>
+                  <h3>{t.pricing.complete.name}</h3>
+                  <p className="pricing-blurb">{t.pricing.complete.blurb}</p>
+                  <p className="pricing-price">
+                    <span className="pricing-amount">{t.pricing.complete.price}</span>
+                    <span className="pricing-per">{t.pricing.complete.per}</span>
+                  </p>
+                  <ul className="pricing-features">
+                    {t.pricing.complete.features.map((feature) => (
+                      <li key={feature}><IconCheck /> {feature}</li>
+                    ))}
+                  </ul>
+                  <a className="btn btn--coral pricing-cta" href={SIGNUP_URL}>
+                    {t.pricing.complete.cta}
+                  </a>
+                </article>
+              </Reveal>
+            </div>
+            <Reveal delay={160}>
+              <ul className="pricing-notes">
+                {t.pricing.notes.map((note) => (
+                  <li key={note}>{note}</li>
+                ))}
+              </ul>
+            </Reveal>
+          </div>
+        </section>
+
+        {/* ---------------- FAQ ---------------- */}
+        <section className="section section--mist" id="faq">
+          <div className="wrap faq-grid">
+            <Reveal>
+              <div className="faq-side">
+                <h2 className="section-title">
+                  {t.faq.titleA} <em>{t.faq.titleEm}</em>
+                </h2>
+                <p className="section-lede">{t.faq.lede}</p>
+                <div className="faq-side-card">
+                  <IconChat />
+                  <p>
+                    <strong>{t.faq.sideTitle}</strong>
+                    <br />
+                    {t.faq.sideText}
+                  </p>
+                  <a className="btn btn--primary" href={TRIAL_DEMO_URL}>{t.nav.tryDemo}</a>
+                </div>
+              </div>
+            </Reveal>
+            <Reveal delay={120}>
+              <Faq />
+            </Reveal>
+          </div>
+        </section>
+
+        {/* ---------------- FINAL CTA ---------------- */}
+        <section className="section final-cta-section">
+          <div className="wrap">
+            <Reveal>
+              <div className="final-cta">
+                <span className="final-sun" aria-hidden="true" />
+                <Logo tone="light" />
+                <h2>
+                  {t.cta.titleA} <em>{t.cta.titleEm}</em>
+                </h2>
+                <p>{t.cta.text}</p>
+                <div className="final-ctas">
+                  <a className="btn btn--coral" href={SIGNUP_URL}>{t.cta.primary}</a>
+                  <a className="btn btn--ghost-light" href="#how">{t.cta.secondary}</a>
+                </div>
+              </div>
+            </Reveal>
+          </div>
+        </section>
+      </main>
+
+      {/* ---------------- FOOTER ---------------- */}
+      <footer className="site-footer">
+        <div className="wrap footer-inner">
+          <div className="footer-brand">
+            <Logo />
+            <p>Warm welcomes, every stay.</p>
+          </div>
+          <nav className="footer-links" aria-label="Footer">
+            <a href="#how">{t.nav.how}</a>
+            <a href="#demo">{t.nav.demo}</a>
+            <a href="#features">{t.nav.features}</a>
+            <a href="#pricing">{t.nav.pricing}</a>
+            <a href="#faq">{t.nav.faq}</a>
+          </nav>
+          <p className="footer-fine">
+            © {year} {t.footer.fine}
+          </p>
+        </div>
+      </footer>
+    </>
+  );
+}
