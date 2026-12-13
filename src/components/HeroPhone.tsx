@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Logo from "./Logo";
 import { useLang } from "./I18n";
 
@@ -14,6 +14,14 @@ export default function HeroPhone() {
   const p = t.hero.phone;
   const [phase, setPhase] = useState(0);
   const [still, setStill] = useState(false);
+  const bodyRef = useRef<HTMLDivElement>(null);
+
+  // Keep the newest bubble in view inside the fixed-height phone frame,
+  // so the layout around it never moves.
+  useEffect(() => {
+    const el = bodyRef.current;
+    if (el) el.scrollTo({ top: el.scrollHeight, behavior: still ? "auto" : "smooth" });
+  }, [phase, still]);
 
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -38,7 +46,7 @@ export default function HeroPhone() {
             <span>{p.headerSub}</span>
           </div>
         </div>
-        <div className="wa-body" aria-hidden="true">
+        <div className="wa-body" aria-hidden="true" ref={bodyRef}>
           <span className="wa-day">{p.day}</span>
 
           {show(0) && (

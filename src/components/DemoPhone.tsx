@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Logo from "./Logo";
 import { useLang } from "./I18n";
 import { DEMO_PROPERTY } from "@/lib/site";
@@ -22,6 +22,13 @@ export default function DemoPhone() {
   const conversation = t.demo.conversation as unknown as Msg[];
   const [phase, setPhase] = useState(1);
   const [still, setStill] = useState(false);
+  const bodyRef = useRef<HTMLDivElement>(null);
+
+  // Scroll the fixed-height chat to the newest bubble, like WhatsApp.
+  useEffect(() => {
+    const el = bodyRef.current;
+    if (el) el.scrollTo({ top: el.scrollHeight, behavior: still ? "auto" : "smooth" });
+  }, [phase, still]);
 
   // Timeline slots: each guest message is one slot; each sapastay reply
   // is preceded by a "typing" slot.
@@ -50,9 +57,7 @@ export default function DemoPhone() {
         <ul className="demo-bullets">
           {t.demo.bullets.map((bullet) => (
             <li key={bullet}>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="check-icon">
-                <path d="M20 6 9 17l-5-5" />
-              </svg>
+              <span className="demo-bullet-dot" aria-hidden="true" />
               {bullet}
             </li>
           ))}
@@ -71,7 +76,7 @@ export default function DemoPhone() {
               <span>{t.demo.headerSub}</span>
             </div>
           </div>
-          <div className="wa-body" aria-hidden="true">
+          <div className="wa-body" aria-hidden="true" ref={bodyRef}>
             <span className="wa-day">{t.hero.phone.day}</span>
             {slots.map((slot, slotIndex) => {
               if (slot.type === "typing") {

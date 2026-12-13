@@ -171,7 +171,7 @@ export default function Home() {
           <div className="wrap">
             <Reveal>
               <h2 className="section-title">
-                {t.how.titleA} <em>{t.how.titleEm}</em>
+                {t.how.titleA} {t.how.titleEm}
               </h2>
               <p className="section-lede">{t.how.lede}</p>
             </Reveal>
@@ -198,7 +198,7 @@ export default function Home() {
           <div className="wrap">
             <Reveal>
               <h2 className="section-title">
-                {t.demo.titleA} <em>{t.demo.titleEm}</em>
+                {t.demo.titleA} {t.demo.titleEm}
               </h2>
               <p className="section-lede">{t.demo.lede}</p>
             </Reveal>
@@ -213,7 +213,7 @@ export default function Home() {
           <div className="wrap">
             <Reveal>
               <h2 className="section-title">
-                {t.features.titleA} <em>{t.features.titleEm}</em>
+                {t.features.titleA} {t.features.titleEm}
               </h2>
               <p className="section-lede">{t.features.lede}</p>
             </Reveal>
@@ -281,7 +281,7 @@ export default function Home() {
               <div className="owners-panel">
                 <div className="owners-copy">
                   <h2>
-                    {t.owners.titleA} <em>{t.owners.titleEm}</em>
+                    {t.owners.titleA} {t.owners.titleEm}
                   </h2>
                   <p>{t.owners.text}</p>
                   <ul className="owners-list">
@@ -312,7 +312,7 @@ export default function Home() {
           <div className="wrap">
             <Reveal>
               <h2 className="section-title">
-                {t.pricing.titleA} <em>{t.pricing.titleEm}</em>
+                {t.pricing.titleA} {t.pricing.titleEm}
               </h2>
               <p className="section-lede">{t.pricing.lede}</p>
             </Reveal>
@@ -372,7 +372,7 @@ export default function Home() {
             <Reveal>
               <div className="faq-side">
                 <h2 className="section-title">
-                  {t.faq.titleA} <em>{t.faq.titleEm}</em>
+                  {t.faq.titleA} {t.faq.titleEm}
                 </h2>
                 <p className="section-lede">{t.faq.lede}</p>
                 <div className="faq-side-card">
