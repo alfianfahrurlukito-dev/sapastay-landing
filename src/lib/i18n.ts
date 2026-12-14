@@ -8,7 +8,7 @@ const en = {
     pricing: "Pricing",
     faq: "FAQ",
     signIn: "Sign in",
-    signUp: "Sign up",
+    signUp: "Start free trial",
     tryDemo: "Try the demo",
   },
   hero: {
@@ -18,6 +18,7 @@ const en = {
     sub: "sapastay answers your guests on WhatsApp, from your own property details: directions, facilities, policies and your booking link. And the moment a human is needed, your team takes over.",
     ctaDemo: "Try the live demo",
     ctaHow: "See how it works",
+    trialNote: "14 days free, including Rp50,000 AI credit. No credit card required.",
     points: [
       "Answers from your profile, never invented",
       "A person takes over whenever asked",
@@ -161,6 +162,9 @@ const en = {
     titleA: "Simple pricing,",
     titleEm: "per property.",
     lede: "One monthly price for each property you welcome. Every plan includes AI credit every month; replies beyond it simply draw on your top-up wallet. Meta's per-message WhatsApp fees are billed by Meta directly to your business account, never on our invoice.",
+    trialTitle: "New to sapastay? Start with 14 days free",
+    trialText: "Every trial includes Rp50,000 in AI credit, so your guests get real answers from day one. No credit card to start, and one trial per property WhatsApp number. When the trial ends, choose a plan to keep going; unused trial credit expires with the trial.",
+    trialCta: "Start your free trial",
     essential: {
       name: "Essential",
       price: "Rp199,000",
@@ -174,7 +178,7 @@ const en = {
         "Wallet top-up anytime for extra replies",
       ],
       excluded: "Live PMS availability not included",
-      cta: "Try the demo",
+      cta: "Start free trial",
     },
     complete: {
       name: "Complete",
@@ -189,12 +193,13 @@ const en = {
         "One-time PMS setup: Rp250,000",
         "Honest fallback to your booking link when the PMS is unavailable",
       ],
-      cta: "Try the demo",
+      cta: "Start free trial",
     },
     notes: [
       "WhatsApp message fees: Meta bills your business account directly per delivered message (the first 1,000 service messages per number each month are free). Rates follow the guest's country and can change when Meta updates them.",
       "Included AI credit resets each billing period and doesn't roll over. Extra replies draw on your wallet at the model's actual cost.",
       "First Complete month: Rp549,000 (Rp299,000 + Rp250,000 one-time PMS setup). Custom PMS integrations are quoted separately.",
+      "Free trial: 14 days per property with a one-time Rp50,000 AI credit. The credit pays for AI replies during the trial and expires when the trial ends; it does not convert into wallet balance. One trial per property WhatsApp number.",
     ],
   },
   faq: {
@@ -224,13 +229,17 @@ const en = {
         q: "Can we change how sapastay speaks?",
         a: "Yes. Your profile sets the tone and the details, how formal, which languages you welcome guests in, and exactly what your team wants answered automatically versus handled personally.",
       },
+      {
+        q: "How does the free trial work?",
+        a: "Sign up with your property’s WhatsApp number and you get 14 days with Rp50,000 in AI credit, no credit card required. sapastay answers from the profile you set up, and your team can take over anytime. When the trial ends, the credit expires; choose Essential or Complete to keep going. One trial per property number.",
+      },
     ],
   },
   cta: {
     titleA: "Give every guest a",
     titleEm: "warm welcome.",
     text: "Start with a conversation. sapastay handles the everyday questions on WhatsApp, your team handles the moments guests will remember.",
-    primary: "Try the live demo",
+    primary: "Start your free trial",
     secondary: "See how it works",
   },
   footer: {
@@ -254,7 +263,7 @@ const id: Dict = {
     pricing: "Harga",
     faq: "FAQ",
     signIn: "Masuk",
-    signUp: "Daftar",
+    signUp: "Coba gratis",
     tryDemo: "Coba demo",
   },
   hero: {
@@ -264,6 +273,7 @@ const id: Dict = {
     sub: "sapastay menjawab tamu Anda di WhatsApp, dari detail properti Anda sendiri: petunjuk lokasi, fasilitas, kebijakan, dan link booking Anda. Begitu tamu butuh manusia, tim Anda yang mengambil alih.",
     ctaDemo: "Coba demo langsung",
     ctaHow: "Lihat cara kerjanya",
+    trialNote: "Gratis 14 hari, termasuk kredit AI Rp50.000. Tanpa kartu kredit.",
     points: [
       "Jawaban dari profil Anda, tidak pernah mengarang",
       "Manusia mengambil alih kapan pun diminta",
@@ -407,6 +417,9 @@ const id: Dict = {
     titleA: "Harga sederhana,",
     titleEm: "per properti.",
     lede: "Satu harga bulanan untuk setiap properti yang Anda sambut. Setiap paket sudah termasuk kredit AI setiap bulan; balasan selebihnya memakai saldo wallet top-up Anda. Biaya pesan WhatsApp dari Meta ditagih Meta langsung ke akun bisnis Anda, tidak pernah muncul di invoice kami.",
+    trialTitle: "Baru di sapastay? Mulai dengan 14 hari gratis",
+    trialText: "Setiap trial termasuk kredit AI Rp50.000, jadi tamu Anda mendapat jawaban sungguhan sejak hari pertama. Tanpa kartu kredit untuk mulai, dan satu trial untuk setiap nomor WhatsApp properti. Saat trial selesai, pilih paket untuk melanjutkan; kredit trial yang belum terpakai berakhir bersama trial.",
+    trialCta: "Mulai coba gratis",
     essential: {
       name: "Esensial",
       price: "Rp199.000",
@@ -420,7 +433,7 @@ const id: Dict = {
         "Top-up wallet kapan saja untuk balasan tambahan",
       ],
       excluded: "Ketersediaan live dari PMS tidak termasuk",
-      cta: "Coba demo",
+      cta: "Mulai coba gratis",
     },
     complete: {
       name: "Lengkap",
@@ -435,12 +448,13 @@ const id: Dict = {
         "Setup PMS one-time: Rp250.000",
         "Fallback jujur ke link booking saat PMS tidak tersedia",
       ],
-      cta: "Coba demo",
+      cta: "Mulai coba gratis",
     },
     notes: [
       "Biaya pesan WhatsApp: Meta menagih akun bisnis Anda langsung per pesan yang terkirim (1.000 service message pertama per nomor setiap bulan gratis). Tarif mengikuti negara tamu dan bisa berubah saat Meta memperbaruinya.",
       "Kredit AI termasuk reset setiap periode dan tidak terbawa ke periode berikutnya. Balasan tambahan memakai wallet Anda sebesar biaya model yang sebenarnya.",
       "Bulan pertama Lengkap: Rp549.000 (Rp299.000 + Rp250.000 setup PMS one-time). Integrasi PMS custom dikutip terpisah.",
+      "Trial gratis: 14 hari per properti dengan kredit AI one-time Rp50.000. Kredit dipakai untuk balasan AI selama trial dan berakhir saat trial selesai; tidak berubah menjadi saldo wallet. Satu trial per nomor WhatsApp properti.",
     ],
   },
   faq: {
@@ -470,13 +484,17 @@ const id: Dict = {
         q: "Bisakah kami mengatur cara sapastay berbicara?",
         a: "Bisa. Profil Anda yang menetapkan nada dan detailnya, seberapa formal, bahasa apa saja untuk menyambut tamu, dan persis hal mana yang tim Anda ingin dijawab otomatis versus ditangani secara personal.",
       },
+      {
+        q: "Bagaimana cara kerja trial gratisnya?",
+        a: "Daftar dengan nomor WhatsApp properti Anda dan Anda mendapat 14 hari dengan kredit AI Rp50.000, tanpa kartu kredit. sapastay menjawab dari profil yang Anda atur, dan tim Anda bisa mengambil alih kapan saja. Saat trial selesai kreditnya berakhir; pilih Esensial atau Lengkap untuk melanjutkan. Satu trial per nomor properti.",
+      },
     ],
   },
   cta: {
     titleA: "Beri setiap tamu",
     titleEm: "sambutan hangat.",
     text: "Mulai dari sebuah percakapan. sapastay menangani pertanyaan sehari-hari di WhatsApp, tim Anda menangani momen yang akan diingat tamu.",
-    primary: "Coba demo langsung",
+    primary: "Mulai coba gratis 14 hari",
     secondary: "Lihat cara kerjanya",
   },
   footer: {

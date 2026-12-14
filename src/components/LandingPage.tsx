@@ -134,6 +134,10 @@ export default function Home() {
                   {t.hero.ctaHow}
                 </a>
               </div>
+              <p className="hero-trial hero-rise" style={{ animationDelay: ".4s" }}>
+                {t.hero.trialNote}{" "}
+                <a href={SIGNUP_URL}>{t.nav.signUp}</a>
+              </p>
               <ul className="hero-points hero-rise" style={{ animationDelay: ".45s" }}>
                 {t.hero.points.map((point) => (
                   <li key={point}><IconCheck /> {point}</li>
@@ -320,6 +324,17 @@ export default function Home() {
                 {t.pricing.titleA} {t.pricing.titleEm}
               </h2>
               <p className="section-lede">{t.pricing.lede}</p>
+            </Reveal>
+            <Reveal>
+              <div className="pricing-trial">
+                <div>
+                  <h3>{t.pricing.trialTitle}</h3>
+                  <p>{t.pricing.trialText}</p>
+                </div>
+                <a className="btn btn--primary" href={SIGNUP_URL}>
+                  {t.pricing.trialCta}
+                </a>
+              </div>
             </Reveal>
             <div className="pricing-grid">
               <Reveal>

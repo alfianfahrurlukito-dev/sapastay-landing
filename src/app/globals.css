@@ -168,7 +168,10 @@ a { color: var(--terracotta); }
 .hero h1 { font-size: clamp(40px, 4.6vw, 58px); margin: 0 0 20px; }
 .hero h1 em { color: var(--terracotta); }
 .hero-sub { font-size: 17.5px; color: var(--ink-soft); max-width: 52ch; margin: 0 0 28px; }
-.hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 30px; }
+.hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 12px; }
+.hero-trial { font-size: 13.5px; font-weight: 600; color: var(--sage); margin: 0 0 24px; }
+.hero-trial a { color: var(--terracotta); text-decoration: none; border-bottom: 1.5px solid var(--coral); }
+.hero-trial a:hover { color: var(--forest); }
 .hero-points { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
 .hero-points li { display: flex; align-items: center; gap: 10px; font-size: 15px; color: var(--ink-soft); font-weight: 500; }
 .check-icon { width: 18px; height: 18px; color: var(--terracotta); flex: none; }
@@ -457,6 +460,17 @@ a.cta-chip { text-decoration: none; }
 .status--booking { background: var(--sand); color: #7a5a1e; }
 
 /* ---------------- Pricing ---------------- */
+.pricing-trial {
+  display: flex; align-items: center; justify-content: space-between; gap: 22px; flex-wrap: wrap;
+  background: var(--sand);
+  border: 1.5px dashed var(--sand-deep);
+  border-radius: 24px;
+  padding: 24px 30px;
+  max-width: 940px;
+  margin: 0 auto 20px;
+}
+.pricing-trial h3 { font-size: 21px; margin: 0 0 6px; }
+.pricing-trial p { margin: 0; color: var(--ink-soft); font-size: 15px; max-width: 64ch; }
 .pricing-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: stretch; max-width: 940px; margin: 0 auto; }
 .pricing-card {
   position: relative;
