@@ -7,6 +7,7 @@ import DemoPhone from "@/components/DemoPhone";
 import Faq from "@/components/Faq";
 import { LanguageSwitch, useLang } from "@/components/I18n";
 import { TRIAL_DEMO_URL, SIGNUP_URL, PORTAL_LOGIN_URL } from "@/lib/site";
+import { PUBLIC_EMAIL, buildJsonLd } from "@/lib/seo";
 
 /* ---------- small inline icons (stroke, round caps) ---------- */
 function IconChat() {
@@ -69,11 +70,15 @@ function IconCheck() {
 const STEP_ICONS = [IconChat, IconBook, IconHand];
 
 export default function Home() {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const year = new Date().getFullYear();
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(buildJsonLd(lang)) }}
+      />
       {/* ---------------- NAV ---------------- */}
       <header className="site-nav">
         <div className="wrap nav-inner">
@@ -418,7 +423,12 @@ export default function Home() {
         <div className="wrap footer-inner">
           <div className="footer-brand">
             <Logo />
-            <p>Warm welcomes, every stay.</p>
+            <p>
+              {t.hero.titleA} {t.hero.titleEm}
+            </p>
+            <p>
+              <a href={`mailto:${PUBLIC_EMAIL}`}>{PUBLIC_EMAIL}</a>
+            </p>
           </div>
           <nav className="footer-links" aria-label="Footer">
             <a href="#how">{t.nav.how}</a>

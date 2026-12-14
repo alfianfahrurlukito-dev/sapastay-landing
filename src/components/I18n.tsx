@@ -5,6 +5,7 @@ import {
   useContext,
   useEffect,
   useState,
+  type MouseEvent,
   type ReactNode,
 } from "react";
 import { dict, type Dict, type Lang } from "@/lib/i18n";
@@ -19,17 +20,25 @@ const LangContext = createContext<LangContextValue | null>(null);
 
 const STORAGE_KEY = "sapastay-lang";
 
-export function LangProvider({ children }: { children: ReactNode }) {
-  const [lang, setLangState] = useState<Lang>("en");
+export function LangProvider({
+  children,
+  initialLang,
+}: {
+  children: ReactNode;
+  /** Route locale ("/" = en, "/id" = id). When set, the URL wins over stored preference. */
+  initialLang?: Lang;
+}) {
+  const [lang, setLangState] = useState<Lang>(initialLang ?? "en");
 
   useEffect(() => {
+    if (initialLang) return;
     const stored = window.localStorage.getItem(STORAGE_KEY);
     if (stored === "id" || stored === "en") {
       setLangState(stored);
     } else if (window.navigator.language?.toLowerCase().startsWith("id")) {
       setLangState("id");
     }
-  }, []);
+  }, [initialLang]);
 
   useEffect(() => {
     document.documentElement.lang = lang === "id" ? "id" : "en";
@@ -55,26 +64,35 @@ export function useLang(): LangContextValue {
 
 export function LanguageSwitch() {
   const { lang, setLang } = useLang();
+
+  // Locale is URL-driven now: "/" (en) and "/id" (id) are separate indexable
+  // pages, so switching navigates (full load) and keeps the current #anchor.
+  const go = (path: string) => (e: MouseEvent<HTMLAnchorElement>) => {
+    e.preventDefault();
+    setLang(path === "/id" ? "id" : "en");
+    window.location.href = path + window.location.hash;
+  };
+
   return (
     <div className="lang-switch" role="group" aria-label="Language / Bahasa">
-      <button
-        type="button"
-        aria-pressed={lang === "en"}
+      <a
+        href="/"
         aria-label="English"
+        aria-current={lang === "en" ? "true" : undefined}
         className={lang === "en" ? "is-active" : ""}
-        onClick={() => setLang("en")}
+        onClick={go("/")}
       >
         EN
-      </button>
-      <button
-        type="button"
-        aria-pressed={lang === "id"}
+      </a>
+      <a
+        href="/id"
         aria-label="Bahasa Indonesia"
+        aria-current={lang === "id" ? "true" : undefined}
         className={lang === "id" ? "is-active" : ""}
-        onClick={() => setLang("id")}
+        onClick={go("/id")}
       >
         ID
-      </button>
+      </a>
     </div>
   );
 }

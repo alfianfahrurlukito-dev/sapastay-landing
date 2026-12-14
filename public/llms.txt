@@ -1,0 +1,37 @@
+# sapastay
+
+> sapastay is a WhatsApp AI receptionist for boutique hotels, villas and resorts in Indonesia. It answers guests on the property's own WhatsApp number using only the property's approved profile (location and Maps pin, facilities, house policies, booking link, and — when connected — live PMS availability). It never invents answers: when a question is outside the profile or a guest asks for a person, the conversation is handed to the property team with full context. Guests need no new app or account.
+
+## Key pages
+
+- [sapastay home](https://sapastay.ai.id/): product overview, live demo, features, pricing and FAQ
+- [sapastay Bahasa Indonesia](https://sapastay.ai.id/id): halaman yang sama dalam Bahasa Indonesia
+- [Pricing](https://sapastay.ai.id/pricing.md): structured pricing in markdown
+- [Sign up](https://app.sapastay.ai.id/signup): create a hotel workspace
+- [Hotel portal sign-in](https://app.sapastay.ai.id/portal-login): existing hotels sign in
+
+## How it works
+
+- [How it works](https://sapastay.ai.id/#how): guests message the property's usual WhatsApp number; sapastay answers from the property profile; the team takes over whenever asked
+- [Live demo](https://sapastay.ai.id/#demo): illustrative guest conversation showing price, booking-link and location-pin replies
+- [Features](https://sapastay.ai.id/#features): property-true answers, Maps pin in location replies, booking link sent word-for-word, optional live PMS availability, shared inbox with human takeover
+- [Owners](https://sapastay.ai.id/#owners): control over tone, languages and which questions automation may answer
+
+## Pricing summary
+
+- Essential: Rp199.000 per month per property, including Rp50.000 monthly AI credit. Live PMS availability not included.
+- Complete: Rp299.000 per month per property, including Rp100.000 monthly AI credit, live PMS/channel-manager availability, and a one-time Rp250.000 PMS setup. First Complete month totals Rp549.000.
+- Meta's per-message WhatsApp fees are billed by Meta directly to the property's business account (the first 1.000 service messages per number each month are free), never on sapastay's invoice.
+- Full details: [pricing.md](https://sapastay.ai.id/pricing.md)
+
+## FAQ
+
+- Does sapastay replace the front desk team? No — it supports them, and hands over to staff the moment a guest asks for a person. Full answer: [FAQ](https://sapastay.ai.id/#faq)
+- Do guests need to install anything? No — guests message the property's business WhatsApp number as usual.
+- Where do the answers come from? From the property profile the team approves; unknown questions are escalated instead of guessed.
+- What if the property does not use a PMS? sapastay still answers everyday questions and shares the booking link; live availability is optional.
+- Can the property change how sapastay speaks? Yes — tone, formality and guest languages are set in the property profile.
+
+## Contact
+
+- Email: halo@sapastay.ai.id
