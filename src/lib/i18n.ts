@@ -19,6 +19,10 @@ const en = {
     ctaDemo: "Try the live demo",
     ctaHow: "See how it works",
     trialNote: "14 days free, including Rp50,000 AI credit. No credit card required.",
+    trialNumberLabel: "Try it now on WhatsApp:",
+    trialNumber: "+1 555-612-6912",
+    trialNumberNote:
+      "Message this number as a guest and sapastay answers live — the property behind it is a demo, so ask about prices, check-in or directions.",
     points: [
       "Answers from your profile, never invented",
       "A person takes over whenever asked",
@@ -75,6 +79,9 @@ const en = {
     headerSub: "online · assisted by sapastay",
     aria: "Live chat demo: a guest asks about the nightly price, how to book, and the location, and sapastay answers each time.",
     note: "Every answer is written from the property’s own profile, never invented. When something is outside that profile, sapastay brings your team in.",
+    liveLabel: "Try it for real on WhatsApp:",
+    liveNote:
+      "Chat with the demo property at {number} — same answers, live, from a phone in your pocket. No sign-up needed to look around.",
     bullets: [
       "Live prices from the Google listing",
       "Booking at the best available price",
@@ -195,12 +202,13 @@ const en = {
         "One-time PMS setup: Rp250,000",
         "Honest fallback to your booking link when the PMS is unavailable",
       ],
+      foot: "First month Rp549,000, including the one-time PMS setup.",
       cta: "Start free trial",
     },
     notes: [
       "WhatsApp message fees: Meta bills your business account directly per delivered message (the first 1,000 service messages per number each month are free). Rates follow the guest's country and can change when Meta updates them.",
       "Included AI credit resets each billing period and doesn't roll over. Extra replies draw on your wallet at the model's actual cost.",
-      "First Complete month: Rp549,000 (Rp299,000 + Rp250,000 one-time PMS setup). Custom PMS integrations are quoted separately.",
+      "Custom PMS integrations are quoted separately.",
       "Free trial: 14 days per property with a one-time Rp50,000 AI credit. The credit pays for AI replies during the trial and expires when the trial ends; it does not convert into wallet balance. One trial per property WhatsApp number.",
     ],
     prepaid: {
@@ -232,7 +240,7 @@ const en = {
     titleEm: "answered",
     lede: "The questions owners ask us most, answered the way sapastay would: plainly, and without guessing.",
     sideTitle: "Still curious?",
-    sideText: "The fastest way to understand sapastay is to watch it answer a guest.",
+    sideText: "The fastest way to understand sapastay is to watch it answer a guest — right in WhatsApp, at {number}.",
     items: [
       {
         q: "Does sapastay replace my front desk team?",
@@ -269,6 +277,7 @@ const en = {
   },
   footer: {
     fine: "sapastay · WhatsApp answers for boutique hotels, villas & resorts.",
+    trialLabel: "Try sapastay as a guest on WhatsApp:",
   },
   login: {
     title: "Owner sign-in is coming soon",
@@ -299,6 +308,10 @@ const id: Dict = {
     ctaDemo: "Coba demo langsung",
     ctaHow: "Lihat cara kerjanya",
     trialNote: "Gratis 14 hari, termasuk kredit AI Rp50.000. Tanpa kartu kredit.",
+    trialNumberLabel: "Coba langsung di WhatsApp:",
+    trialNumber: "+1 555-612-6912",
+    trialNumberNote:
+      "Kirim pesan ke nomor ini sebagai tamu dan sapastay membalas secara live — properti di baliknya adalah demo, jadi tanyakan soal harga, check-in, atau arah lokasi.",
     points: [
       "Jawaban dari profil Anda, tidak pernah mengarang",
       "Manusia mengambil alih kapan pun diminta",
@@ -355,6 +368,9 @@ const id: Dict = {
     headerSub: "online · dibantu sapastay",
     aria: "Demo live chat: tamu bertanya soal harga per malam, cara booking, dan lokasi, dan sapastay menjawab setiap kali.",
     note: "Setiap jawaban ditulis dari profil properti itu sendiri, tidak pernah dikarang. Jika ada hal di luar profil, sapastay menghadirkan tim Anda.",
+    liveLabel: "Coba sungguhan di WhatsApp:",
+    liveNote:
+      "Ngobrol dengan properti demo di {number} — jawaban yang sama, live, dari ponsel di saku Anda. Tanpa daftar untuk sekadar melihat.",
     bullets: [
       "Harga live dari listing Google",
       "Booking dengan harga terbaik yang tersedia",
@@ -475,12 +491,13 @@ const id: Dict = {
         "Setup PMS one-time: Rp250.000",
         "Fallback jujur ke link booking saat PMS tidak tersedia",
       ],
+      foot: "Bulan pertama Rp549.000, termasuk setup PMS one-time.",
       cta: "Mulai coba gratis",
     },
     notes: [
       "Biaya pesan WhatsApp: Meta menagih akun bisnis Anda langsung per pesan yang terkirim (1.000 service message pertama per nomor setiap bulan gratis). Tarif mengikuti negara tamu dan bisa berubah saat Meta memperbaruinya.",
       "Kredit AI termasuk reset setiap periode dan tidak terbawa ke periode berikutnya. Balasan tambahan memakai wallet Anda sebesar biaya model yang sebenarnya.",
-      "Bulan pertama Lengkap: Rp549.000 (Rp299.000 + Rp250.000 setup PMS one-time). Integrasi PMS custom dikutip terpisah.",
+      "Integrasi PMS custom dikutip terpisah.",
       "Trial gratis: 14 hari per properti dengan kredit AI one-time Rp50.000. Kredit dipakai untuk balasan AI selama trial dan berakhir saat trial selesai; tidak berubah menjadi saldo wallet. Satu trial per nomor WhatsApp properti.",
     ],
     prepaid: {
@@ -512,7 +529,7 @@ const id: Dict = {
     titleEm: "dijawab",
     lede: "Pertanyaan yang paling sering diajukan pemilik kepada kami, dijawab seperti sapastay: lugas, dan tanpa menebak.",
     sideTitle: "Masih penasaran?",
-    sideText: "Cara tercepat memahami sapastay adalah melihatnya menjawab tamu.",
+    sideText: "Cara tercepat memahami sapastay adalah melihatnya menjawab tamu — langsung di WhatsApp, di {number}.",
     items: [
       {
         q: "Apakah sapastay menggantikan tim front desk kami?",
@@ -549,6 +566,7 @@ const id: Dict = {
   },
   footer: {
     fine: "sapastay · Jawaban WhatsApp untuk hotel butik, villa & resor.",
+    trialLabel: "Coba sapastay sebagai tamu di WhatsApp:",
   },
   login: {
     title: "Masuk pemilik segera hadir",

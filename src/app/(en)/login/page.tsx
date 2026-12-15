@@ -15,7 +15,7 @@ export default function LoginPage() {
         <h1>{t.login.title}</h1>
         <p>{t.login.text}</p>
         <div className="login-actions">
-          <a className="btn btn--primary" href={TRIAL_DEMO_URL}>
+          <a className="btn btn--primary" href={TRIAL_DEMO_URL} target="_blank" rel="noopener noreferrer">
             {t.login.cta}
           </a>
           <a className="btn btn--ghost" href="/">

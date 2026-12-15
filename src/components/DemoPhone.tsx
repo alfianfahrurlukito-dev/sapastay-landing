@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Logo from "./Logo";
 import { useLang } from "./I18n";
-import { DEMO_PROPERTY } from "@/lib/site";
+import { DEMO_PROPERTY, TRIAL_DEMO_URL } from "@/lib/site";
 
 type Msg = {
   from: "guest" | "sapastay";
@@ -22,7 +22,12 @@ export default function DemoPhone() {
   const conversation = t.demo.conversation as unknown as Msg[];
   const [phase, setPhase] = useState(1);
   const [still, setStill] = useState(false);
+  const [started, setStarted] = useState(false);
   const bodyRef = useRef<HTMLDivElement>(null);
+  const rootRef = useRef<HTMLDivElement>(null);
+
+  const withDemoNumber = (template: string, number: string) =>
+    template.replace("{number}", number);
 
   // Scroll the fixed-height chat to the newest bubble, like WhatsApp.
   useEffect(() => {
@@ -41,18 +46,37 @@ export default function DemoPhone() {
     return out;
   }, [conversation]);
 
+  // Hold the full conversation on screen: it plays once, when the section
+  // is actually in view, then stays as a readable transcript.
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
       setStill(true);
       return;
     }
-    const cycle = slots.length + 2; // +1 hold at the end, then loop
-    const id = setInterval(() => setPhase((p) => (p >= cycle ? 1 : p + 1)), 1500);
-    return () => clearInterval(id);
-  }, [slots.length]);
+    const el = rootRef.current;
+    if (!el) return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setStarted(true);
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.25 },
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (!started || still) return;
+    if (phase > slots.length) return;
+    const id = setTimeout(() => setPhase((p) => p + 1), 1400);
+    return () => clearTimeout(id);
+  }, [started, still, phase, slots.length]);
 
   return (
-    <div className="demo-grid">
+    <div className="demo-grid" ref={rootRef}>
       <div className="demo-questions">
         <ul className="demo-bullets">
           {t.demo.bullets.map((bullet) => (
@@ -63,6 +87,20 @@ export default function DemoPhone() {
           ))}
         </ul>
         <p className="demo-note">{t.demo.note}</p>
+        <div className="demo-live">
+          <p className="demo-live-label">{t.demo.liveLabel}</p>
+          <a
+            className="demo-live-number"
+            href={TRIAL_DEMO_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {t.hero.trialNumber}
+          </a>
+          <p className="demo-live-note">
+            {withDemoNumber(t.demo.liveNote, t.hero.trialNumber)}
+          </p>
+        </div>
       </div>
 
       <div className="phone phone--demo" role="img" aria-label={t.demo.aria}>

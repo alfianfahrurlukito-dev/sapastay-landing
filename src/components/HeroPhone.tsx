@@ -12,7 +12,7 @@ import { useLang } from "./I18n";
 export default function HeroPhone() {
   const { t } = useLang();
   const p = t.hero.phone;
-  const [phase, setPhase] = useState(0);
+  const [phase, setPhase] = useState(2);
   const [still, setStill] = useState(false);
   const bodyRef = useRef<HTMLDivElement>(null);
 
@@ -28,7 +28,10 @@ export default function HeroPhone() {
       setStill(true);
       return;
     }
-    const id = setInterval(() => setPhase((ph) => (ph + 1) % 6), 1500);
+    const id = setInterval(
+      () => setPhase((ph) => (ph >= 6 ? 2 : ph + 1)),
+      1500,
+    );
     return () => clearInterval(id);
   }, []);
 

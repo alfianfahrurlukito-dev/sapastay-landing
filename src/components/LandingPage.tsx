@@ -9,6 +9,11 @@ import { LanguageSwitch, useLang } from "@/components/I18n";
 import { TRIAL_DEMO_URL, SIGNUP_URL, PORTAL_LOGIN_URL } from "@/lib/site";
 import { PUBLIC_EMAIL, buildJsonLd } from "@/lib/seo";
 
+/** Fill the {number} slot in copy templates with the visible trial number. */
+function withDemoNumber(template: string, number: string) {
+  return template.replace("{number}", number);
+}
+
 /* ---------- small inline icons (stroke, round caps) ---------- */
 function IconChat() {
   return (
@@ -114,6 +119,13 @@ function IconCheck() {
     </svg>
   );
 }
+function IconArrowDown() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M12 5v14M6 13l6 6 6-6" />
+    </svg>
+  );
+}
 
 const STEP_ICONS = [IconChat, IconBook, IconHand];
 const CHANNEL_ICONS = [IconChatChannel, IconInstagram, IconMessenger, IconTelegram, IconGlobe, IconUsers];
@@ -176,17 +188,29 @@ export default function Home() {
                 {t.hero.sub}
               </p>
               <div className="hero-ctas hero-rise" style={{ animationDelay: ".35s" }}>
-                <a className="btn btn--primary" href={TRIAL_DEMO_URL}>
+                <a className="btn btn--primary" href={TRIAL_DEMO_URL} target="_blank" rel="noopener noreferrer">
                   {t.hero.ctaDemo}
                 </a>
-                <a className="btn btn--ghost" href="#how">
-                  {t.hero.ctaHow}
+                <a className="btn btn--quiet" href="#how">
+                  {t.hero.ctaHow} <IconArrowDown />
                 </a>
               </div>
               <p className="hero-trial hero-rise" style={{ animationDelay: ".4s" }}>
                 {t.hero.trialNote}{" "}
                 <a href={SIGNUP_URL}>{t.nav.signUp}</a>
               </p>
+              <div className="hero-try hero-rise" style={{ animationDelay: ".42s" }}>
+                <span className="hero-try-label">{t.hero.trialNumberLabel}</span>
+                <a
+                  className="hero-try-number"
+                  href={TRIAL_DEMO_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {t.hero.trialNumber}
+                </a>
+                <p className="hero-try-note">{t.hero.trialNumberNote}</p>
+              </div>
               <ul className="hero-points hero-rise" style={{ animationDelay: ".45s" }}>
                 {t.hero.points.map((point) => (
                   <li key={point}><IconCheck /> {point}</li>
@@ -229,7 +253,7 @@ export default function Home() {
           <div className="wrap">
             <Reveal>
               <h2 className="section-title">
-                {t.how.titleA} {t.how.titleEm}
+                {t.how.titleA} <em>{t.how.titleEm}</em>
               </h2>
               <p className="section-lede">{t.how.lede}</p>
             </Reveal>
@@ -237,10 +261,12 @@ export default function Home() {
               {t.how.steps.map((step, i) => {
                 const Icon = STEP_ICONS[i];
                 return (
-                  <Reveal delay={i * 120} key={step.title}>
-                    <article className="step-card">
-                      <span className="step-num">{i + 1}</span>
-                      <span className="step-icon"><Icon /></span>
+                  <Reveal delay={i * 100} key={step.title}>
+                    <article className="step">
+                      <div className="step-head">
+                        <span className="step-icon"><Icon /></span>
+                        <span className="step-num">0{i + 1}</span>
+                      </div>
                       <h3>{step.title}</h3>
                       <p>{step.text}</p>
                     </article>
@@ -256,7 +282,7 @@ export default function Home() {
           <div className="wrap">
             <Reveal>
               <h2 className="section-title">
-                {t.demo.titleA} {t.demo.titleEm}
+                {t.demo.titleA} <em>{t.demo.titleEm}</em>
               </h2>
               <p className="section-lede">{t.demo.lede}</p>
             </Reveal>
@@ -271,7 +297,7 @@ export default function Home() {
           <div className="wrap">
             <Reveal>
               <h2 className="section-title">
-                {t.features.titleA} {t.features.titleEm}
+                {t.features.titleA} <em>{t.features.titleEm}</em>
               </h2>
               <p className="section-lede">{t.features.lede}</p>
             </Reveal>
@@ -323,8 +349,10 @@ export default function Home() {
 
               <Reveal delay={200} className="bento-wide">
                 <article className="feature feature--coral">
-                  <span className="feature-icon"><IconShield /></span>
-                  <h3>{t.features.coral.title}</h3>
+                  <div className="feature-band-head">
+                    <span className="feature-icon"><IconShield /></span>
+                    <h3>{t.features.coral.title}</h3>
+                  </div>
                   <p>{t.features.coral.text}</p>
                 </article>
               </Reveal>
@@ -339,7 +367,7 @@ export default function Home() {
               <div className="owners-panel">
                 <div className="owners-copy">
                   <h2>
-                    {t.owners.titleA} {t.owners.titleEm}
+                    {t.owners.titleA} <em>{t.owners.titleEm}</em>
                   </h2>
                   <p>{t.owners.text}</p>
                   <ul className="owners-list">
@@ -370,7 +398,7 @@ export default function Home() {
           <div className="wrap">
             <Reveal>
               <h2 className="section-title">
-                {t.pricing.titleA} {t.pricing.titleEm}
+                {t.pricing.titleA} <em>{t.pricing.titleEm}</em>
               </h2>
               <p className="section-lede">{t.pricing.lede}</p>
             </Reveal>
@@ -399,7 +427,7 @@ export default function Home() {
                       <li key={feature}><IconCheck /> {feature}</li>
                     ))}
                   </ul>
-                  <p className="pricing-excluded">{t.pricing.essential.excluded}</p>
+                  <p className="pricing-card-foot">{t.pricing.essential.excluded}</p>
                   <a className="btn btn--primary pricing-cta" href={SIGNUP_URL}>
                     {t.pricing.essential.cta}
                   </a>
@@ -419,6 +447,7 @@ export default function Home() {
                       <li key={feature}><IconCheck /> {feature}</li>
                     ))}
                   </ul>
+                  <p className="pricing-card-foot">{t.pricing.complete.foot}</p>
                   <a className="btn btn--coral pricing-cta" href={SIGNUP_URL}>
                     {t.pricing.complete.cta}
                   </a>
@@ -443,7 +472,11 @@ export default function Home() {
                     <li key={term.months}>
                       <span className="pricing-prepaid-months">{term.months}</span>
                       <span className="pricing-prepaid-save">{term.save}</span>
-                      <span className="pricing-prepaid-detail">{term.detail}</span>
+                      <span className="pricing-prepaid-detail">
+                        {term.detail.split(" · ").map((line) => (
+                          <span key={line}>{line}</span>
+                        ))}
+                      </span>
                       <span className="pricing-prepaid-essential">{term.essential}</span>
                     </li>
                   ))}
@@ -467,11 +500,13 @@ export default function Home() {
               {t.channels.items.map((item, i) => {
                 const Icon = CHANNEL_ICONS[i];
                 return (
-                  <Reveal key={item.name} delay={i * 80}>
-                    <article className="channel-card">
+                  <Reveal key={item.name} delay={i * 70}>
+                    <article className="channel">
                       <span className="channel-icon"><Icon /></span>
-                      <h3>{item.name}</h3>
-                      <p>{item.text}</p>
+                      <div>
+                        <h3>{item.name}</h3>
+                        <p>{item.text}</p>
+                      </div>
                     </article>
                   </Reveal>
                 );
@@ -486,7 +521,7 @@ export default function Home() {
             <Reveal>
               <div className="faq-side">
                 <h2 className="section-title">
-                  {t.faq.titleA} {t.faq.titleEm}
+                  {t.faq.titleA} <em>{t.faq.titleEm}</em>
                 </h2>
                 <p className="section-lede">{t.faq.lede}</p>
                 <div className="faq-side-card">
@@ -494,9 +529,9 @@ export default function Home() {
                   <p>
                     <strong>{t.faq.sideTitle}</strong>
                     <br />
-                    {t.faq.sideText}
+                    {withDemoNumber(t.faq.sideText, t.hero.trialNumber)}
                   </p>
-                  <a className="btn btn--primary" href={TRIAL_DEMO_URL}>{t.nav.tryDemo}</a>
+                  <a className="btn btn--primary" href={TRIAL_DEMO_URL} target="_blank" rel="noopener noreferrer">{t.nav.tryDemo}</a>
                 </div>
               </div>
             </Reveal>
@@ -521,6 +556,17 @@ export default function Home() {
                   <a className="btn btn--coral" href={SIGNUP_URL}>{t.cta.primary}</a>
                   <a className="btn btn--ghost-light" href="#how">{t.cta.secondary}</a>
                 </div>
+                <p className="final-try">
+                  {t.hero.trialNumberLabel}{" "}
+                  <a
+                    className="final-try-number"
+                    href={TRIAL_DEMO_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {t.hero.trialNumber}
+                  </a>
+                </p>
               </div>
             </Reveal>
           </div>
@@ -537,6 +583,16 @@ export default function Home() {
             </p>
             <p>
               <a href={`mailto:${PUBLIC_EMAIL}`}>{PUBLIC_EMAIL}</a>
+            </p>
+            <p className="footer-trial">
+              {t.footer.trialLabel}{" "}
+              <a
+                href={TRIAL_DEMO_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {t.hero.trialNumber}
+              </a>
             </p>
           </div>
           <nav className="footer-links" aria-label="Footer">
