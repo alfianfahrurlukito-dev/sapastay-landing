@@ -41,6 +41,12 @@ const FEATURE_LISTS: Record<Lang, string[]> = {
   ],
 };
 
+/** Trial + prepaid terms, mirrored from dict[lang].pricing (notes + prepaid). */
+const OFFER_NOTES: Record<Lang, string> = {
+  en: "14-day free trial with a one-time Rp50,000 AI credit, no credit card required. Prepay 3, 6 or 12 months for 5%, 10% or 15% off the monthly platform fee; the monthly AI credit stays included for every prepaid month.",
+  id: "Uji coba gratis 14 hari dengan kredit AI Rp50.000 sekali pakai, tanpa kartu kredit. Bayar di muka 3, 6, atau 12 bulan untuk diskon 5%, 10%, atau 15% dari biaya bulanan; kredit AI bulanan tetap termasuk di setiap bulan prabayar.",
+};
+
 const KEYWORDS: Record<Lang, string[]> = {
   en: [
     "WhatsApp AI receptionist",
@@ -163,6 +169,7 @@ export function buildJsonLd(lang: Lang) {
             priceCurrency: "IDR",
             price: idr(d.pricing.essential.price),
             availability: "https://schema.org/InStock",
+            description: OFFER_NOTES[lang],
           },
           {
             "@type": "Offer",
@@ -171,6 +178,7 @@ export function buildJsonLd(lang: Lang) {
             priceCurrency: "IDR",
             price: idr(d.pricing.complete.price),
             availability: "https://schema.org/InStock",
+            description: OFFER_NOTES[lang],
           },
         ],
       },

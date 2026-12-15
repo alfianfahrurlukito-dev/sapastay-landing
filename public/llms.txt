@@ -21,6 +21,8 @@
 
 - Essential: Rp199.000 per month per property, including Rp50.000 monthly AI credit. Live PMS availability not included.
 - Complete: Rp299.000 per month per property, including Rp100.000 monthly AI credit, live PMS/channel-manager availability, and a one-time Rp250.000 PMS setup. First Complete month totals Rp549.000.
+- Free trial: 14 days per property WhatsApp number with a one-time Rp50.000 AI credit, no credit card required. The credit expires with the trial.
+- Prepaid terms cut the monthly platform fee: 3 months 5% off (Complete Rp284.050/mo, Essential Rp189.050/mo), 6 months 10% off (Complete Rp269.100/mo, Essential Rp179.100/mo), 12 months 15% off (Complete Rp254.150/mo, Essential Rp169.150/mo). Monthly AI credit stays included for every prepaid month.
 - Meta's per-message WhatsApp fees are billed by Meta directly to the property's business account (the first 1.000 service messages per number each month are free), never on sapastay's invoice.
 - Full details: [pricing.md](https://sapastay.ai.id/pricing.md)
 
@@ -31,6 +33,7 @@
 - Where do the answers come from? From the property profile the team approves; unknown questions are escalated instead of guessed.
 - What if the property does not use a PMS? sapastay still answers everyday questions and shares the booking link; live availability is optional.
 - Can the property change how sapastay speaks? Yes — tone, formality and guest languages are set in the property profile.
+- Is there a free trial? Yes — 14 days with Rp50.000 AI credit, no credit card, one trial per property WhatsApp number. Full answer: [FAQ](https://sapastay.ai.id/#faq)
 
 ## Contact
 
