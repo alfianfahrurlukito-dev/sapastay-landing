@@ -383,6 +383,25 @@ export default function Home() {
                 ))}
               </ul>
             </Reveal>
+            <Reveal delay={200}>
+              <div className="pricing-prepaid">
+                <div className="pricing-prepaid-head">
+                  <h3>{t.pricing.prepaid.title}</h3>
+                  <p>{t.pricing.prepaid.text}</p>
+                </div>
+                <ul className="pricing-prepaid-terms">
+                  {t.pricing.prepaid.terms.map((term) => (
+                    <li key={term.months}>
+                      <span className="pricing-prepaid-months">{term.months}</span>
+                      <span className="pricing-prepaid-save">{term.save}</span>
+                      <span className="pricing-prepaid-detail">{term.detail}</span>
+                      <span className="pricing-prepaid-essential">{term.essential}</span>
+                    </li>
+                  ))}
+                </ul>
+                <p className="pricing-prepaid-footnote">{t.pricing.prepaid.footnote}</p>
+              </div>
+            </Reveal>
           </div>
         </section>
 

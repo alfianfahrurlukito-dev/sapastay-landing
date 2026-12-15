@@ -201,6 +201,16 @@ const en = {
       "First Complete month: Rp549,000 (Rp299,000 + Rp250,000 one-time PMS setup). Custom PMS integrations are quoted separately.",
       "Free trial: 14 days per property with a one-time Rp50,000 AI credit. The credit pays for AI replies during the trial and expires when the trial ends; it does not convert into wallet balance. One trial per property WhatsApp number.",
     ],
+    prepaid: {
+      title: "Pay longer, pay less",
+      text: "Prepay 3, 6 or 12 months and save on the platform fee. Your full monthly AI credit stays included for every month of the term.",
+      terms: [
+        { months: "3 months", save: "save 5%", detail: "Rp284,050/mo · Rp852,150 upfront", essential: "Essential Rp189,050/mo · Rp567,150" },
+        { months: "6 months", save: "save 10%", detail: "Rp269,100/mo · Rp1,614,600 upfront", essential: "Essential Rp179,100/mo · Rp1,074,600" },
+        { months: "12 months", save: "save 15%", detail: "Rp254,150/mo · Rp3,049,800 upfront", essential: "Essential Rp169,150/mo · Rp2,029,800" },
+      ],
+      footnote: "For Complete, per property; Essential follows the same ladder (save 5, 10 or 15%). Prepaid time already used isn't refundable.",
+    },
   },
   faq: {
     titleA: "Asked,",
@@ -456,6 +466,16 @@ const id: Dict = {
       "Bulan pertama Lengkap: Rp549.000 (Rp299.000 + Rp250.000 setup PMS one-time). Integrasi PMS custom dikutip terpisah.",
       "Trial gratis: 14 hari per properti dengan kredit AI one-time Rp50.000. Kredit dipakai untuk balasan AI selama trial dan berakhir saat trial selesai; tidak berubah menjadi saldo wallet. Satu trial per nomor WhatsApp properti.",
     ],
+    prepaid: {
+      title: "Bayar lebih lama, bayar lebih murah",
+      text: "Bayar di muka 3, 6, atau 12 bulan dan hemat biaya platformnya. Kredit AI penuh Anda tetap termasuk untuk setiap bulan dalam masa tersebut.",
+      terms: [
+        { months: "3 bulan", save: "hemat 5%", detail: "Rp284.050/bln · Rp852.150 di depan", essential: "Esensial Rp189.050/bln · Rp567.150" },
+        { months: "6 bulan", save: "hemat 10%", detail: "Rp269.100/bln · Rp1.614.600 di depan", essential: "Esensial Rp179.100/bln · Rp1.074.600" },
+        { months: "12 bulan", save: "hemat 15%", detail: "Rp254.150/bln · Rp3.049.800 di depan", essential: "Esensial Rp169.150/bln · Rp2.029.800" },
+      ],
+      footnote: "Untuk Lengkap, per properti; Esensial mengikuti tangga yang sama (hemat 5, 10, atau 15%). Masa prepaid yang sudah terpakai tidak dapat dikembalikan.",
+    },
   },
   faq: {
     titleA: "Ditanya,",
