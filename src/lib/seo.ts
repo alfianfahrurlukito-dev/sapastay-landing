@@ -64,9 +64,20 @@ const KEYWORDS: Record<Lang, string[]> = {
   ],
 };
 
+/**
+ * Path for each locale. Indonesian is the primary audience, so "/" is the
+ * default (ID) page and English lives under "/en". The old "/id" URL 301s to
+ * "/" in middleware — it was submitted to Search Console and Bing, so it must
+ * not be dropped on the floor — and "/en" mirrors the previous English path.
+ */
+const LOCALE_PATHS: Record<Lang, string> = {
+  id: "/",
+  en: "/en",
+};
+
 /** Full per-locale metadata for the landing page (canonical + hreflang). */
 export function landingMetadata(lang: Lang): Metadata {
-  const path = lang === "id" ? "/id" : "/";
+  const path = LOCALE_PATHS[lang];
   const title = SITE_TITLES[lang];
   const description = SITE_DESCRIPTIONS[lang];
   return {
@@ -76,8 +87,8 @@ export function landingMetadata(lang: Lang): Metadata {
     alternates: {
       canonical: path,
       languages: {
-        en: "/",
-        id: "/id",
+        id: "/",
+        en: "/en",
         "x-default": "/",
       },
     },
@@ -156,7 +167,7 @@ export function buildJsonLd(lang: Lang) {
         "@type": "SoftwareApplication",
         "@id": `${SITE_URL}/#app`,
         name: "sapastay",
-        url: lang === "id" ? `${SITE_URL}/id` : `${SITE_URL}/`,
+        url: `${SITE_URL}${LOCALE_PATHS[lang]}`,
         applicationCategory: "BusinessApplication",
         operatingSystem: "Web",
         description: APP_DESCRIPTIONS[lang],
@@ -184,7 +195,7 @@ export function buildJsonLd(lang: Lang) {
       },
       {
         "@type": "FAQPage",
-        "@id": `${SITE_URL}${lang === "id" ? "/id" : ""}/#faq`,
+        "@id": `${SITE_URL}${LOCALE_PATHS[lang]}/#faq`,
         inLanguage: lang,
         mainEntity: d.faq.items.map((item) => ({
           "@type": "Question",

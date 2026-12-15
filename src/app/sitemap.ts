@@ -1,5 +1,7 @@
 import type { MetadataRoute } from "next";
 
+/** Canonical URLs only: "/" is the primary (Indonesian) page, "/en" is English.
+ *  The old "/id" 301s to "/" in middleware and must not be listed here. */
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
@@ -9,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
     },
     {
-      url: "https://sapastay.ai.id/id",
+      url: "https://sapastay.ai.id/en",
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.9,

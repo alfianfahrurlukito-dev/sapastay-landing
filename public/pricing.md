@@ -54,5 +54,5 @@ The one-time PMS setup fee (Rp250.000) applies once on Complete, separate from t
 ## Sign up
 
 - Create a hotel workspace: https://app.sapastay.ai.id/signup
-- Product page: https://sapastay.ai.id/ (Bahasa Indonesia: https://sapastay.ai.id/id)
+- Product page: https://sapastay.ai.id/ (English: https://sapastay.ai.id/en)
 - Questions: halo@sapastay.ai.id

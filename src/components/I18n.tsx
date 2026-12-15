@@ -25,7 +25,7 @@ export function LangProvider({
   initialLang,
 }: {
   children: ReactNode;
-  /** Route locale ("/" = en, "/id" = id). When set, the URL wins over stored preference. */
+  /** Route locale ("/" = id, "/en" = en). When set, the URL wins over stored preference. */
   initialLang?: Lang;
 }) {
   const [lang, setLangState] = useState<Lang>(initialLang ?? "en");
@@ -65,31 +65,31 @@ export function useLang(): LangContextValue {
 export function LanguageSwitch() {
   const { lang, setLang } = useLang();
 
-  // Locale is URL-driven now: "/" (en) and "/id" (id) are separate indexable
+  // Locale is URL-driven: "/" (id, primary) and "/en" (en) are separate indexable
   // pages, so switching navigates (full load) and keeps the current #anchor.
   const go = (path: string) => (e: MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
-    setLang(path === "/id" ? "id" : "en");
+    setLang(path === "/en" ? "en" : "id");
     window.location.href = path + window.location.hash;
   };
 
   return (
     <div className="lang-switch" role="group" aria-label="Language / Bahasa">
       <a
-        href="/"
+        href="/en"
         aria-label="English"
         aria-current={lang === "en" ? "true" : undefined}
         className={lang === "en" ? "is-active" : ""}
-        onClick={go("/")}
+        onClick={go("/en")}
       >
         EN
       </a>
       <a
-        href="/id"
+        href="/"
         aria-label="Bahasa Indonesia"
         aria-current={lang === "id" ? "true" : undefined}
         className={lang === "id" ? "is-active" : ""}
-        onClick={go("/id")}
+        onClick={go("/")}
       >
         ID
       </a>
