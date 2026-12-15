@@ -535,6 +535,29 @@ a.cta-chip { text-decoration: none; }
 .pricing-prepaid-essential { color: var(--ink-soft); font-size: 13.5px; border-top: 1px dashed var(--sand-deep); padding-top: 6px; margin-top: 4px; }
 .pricing-prepaid-footnote { margin: 14px 0 0; color: var(--ink-soft); font-size: 13.5px; }
 
+/* ---------------- Channels ---------------- */
+.channels-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.channel-card {
+  background: #fff; border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 26px 24px 24px;
+  height: 100%;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.channel-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-soft); }
+.channel-icon {
+  width: 52px; height: 52px;
+  border-radius: 16px 16px 16px 4px;
+  background: var(--sage-pale); color: var(--sage);
+  display: grid; place-items: center;
+  margin-bottom: 16px;
+}
+.channel-icon svg { width: 25px; height: 25px; }
+.channels-grid .reveal:nth-child(2) .channel-icon { background: #fbe9e2; color: var(--terracotta); }
+.channels-grid .reveal:nth-child(4) .channel-icon { background: #e3edf7; color: #2f6db3; }
+.channel-card h3 { font-size: 20px; margin: 0 0 8px; }
+.channel-card p { margin: 0; color: var(--ink-soft); font-size: 15px; }
+
 /* ---------------- FAQ ---------------- */
 .faq-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 56px; align-items: start; }
 .faq-side .section-lede { margin-bottom: 26px; }
@@ -659,6 +682,7 @@ a.cta-chip { text-decoration: none; }
   .owners-panel { grid-template-columns: 1fr; }
   .pricing-grid { grid-template-columns: 1fr; max-width: 560px; }
   .pricing-prepaid-terms { grid-template-columns: 1fr; }
+  .channels-grid { grid-template-columns: 1fr 1fr; }
   .faq-grid { grid-template-columns: 1fr; gap: 36px; }
 }
 @media (max-width: 760px) {
@@ -672,6 +696,7 @@ a.cta-chip { text-decoration: none; }
   .section { padding: 68px 0; }
   .section--sand, .section--mist { border-radius: 32px; }
   .bento { grid-template-columns: 1fr; grid-template-areas: "big" "mist" "sand" "cream" "wide"; }
+  .channels-grid { grid-template-columns: 1fr; }
   .wa-body { min-height: 420px; }
   .final-cta { border-radius: 120px 120px 32px 32px; }
 }

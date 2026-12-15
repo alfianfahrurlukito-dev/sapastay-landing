@@ -59,6 +59,54 @@ function IconShield() {
     </svg>
   );
 }
+function IconChatChannel() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6.5 5.5 5.5 0 0 1 21.5 12C19 16.5 12 21 12 21z" />
+    </svg>
+  );
+}
+function IconInstagram() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <rect x="3" y="3" width="18" height="18" rx="5" />
+      <circle cx="12" cy="12" r="4" />
+      <path d="M17.2 6.8h.01" />
+    </svg>
+  );
+}
+function IconMessenger() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+    </svg>
+  );
+}
+function IconTelegram() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="m22 2-11 19-4-8z" />
+      <path d="M22 2 7 13" />
+    </svg>
+  );
+}
+function IconGlobe() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="9" />
+      <path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z" />
+    </svg>
+  );
+}
+function IconUsers() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+      <circle cx="9" cy="7" r="4" />
+      <path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8" />
+    </svg>
+  );
+}
 function IconCheck() {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="check-icon">
@@ -68,6 +116,7 @@ function IconCheck() {
 }
 
 const STEP_ICONS = [IconChat, IconBook, IconHand];
+const CHANNEL_ICONS = [IconChatChannel, IconInstagram, IconMessenger, IconTelegram, IconGlobe, IconUsers];
 
 export default function Home() {
   const { t, lang } = useLang();
@@ -402,6 +451,32 @@ export default function Home() {
                 <p className="pricing-prepaid-footnote">{t.pricing.prepaid.footnote}</p>
               </div>
             </Reveal>
+          </div>
+        </section>
+
+        {/* ---------------- CHANNELS ---------------- */}
+        <section className="section" id="channels" style={{ paddingTop: 0 }}>
+          <div className="wrap">
+            <Reveal>
+              <h2 className="section-title">
+                {t.channels.titleA} <em>{t.channels.titleEm}</em>
+              </h2>
+              <p className="section-lede">{t.channels.lede}</p>
+            </Reveal>
+            <div className="channels-grid">
+              {t.channels.items.map((item, i) => {
+                const Icon = CHANNEL_ICONS[i];
+                return (
+                  <Reveal key={item.name} delay={i * 80}>
+                    <article className="channel-card">
+                      <span className="channel-icon"><Icon /></span>
+                      <h3>{item.name}</h3>
+                      <p>{item.text}</p>
+                    </article>
+                  </Reveal>
+                );
+              })}
+            </div>
           </div>
         </section>
 

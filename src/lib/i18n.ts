@@ -161,7 +161,7 @@ const en = {
   pricing: {
     titleA: "Simple pricing,",
     titleEm: "per property.",
-    lede: "One monthly price for each property you welcome. Every plan includes AI credit every month; replies beyond it simply draw on your top-up wallet. Meta's per-message WhatsApp fees are billed by Meta directly to your business account, never on our invoice.",
+    lede: "One flat price per property, not per seat. Every team member, every inbox and every channel below is included from the lowest plan — the only thing that changes between plans is how much AI credit is included, and the PMS connection. Replies beyond your credit simply draw on your top-up wallet. Meta's per-message WhatsApp fees are billed by Meta directly to your business account, never on our invoice.",
     trialTitle: "New to sapastay? Start with 14 days free",
     trialText: "Every trial includes Rp50,000 in AI credit, so your guests get real answers from day one. No credit card to start, and one trial per property WhatsApp number. When the trial ends, choose a plan to keep going; unused trial credit expires with the trial.",
     trialCta: "Start your free trial",
@@ -171,7 +171,9 @@ const en = {
       per: "per month, per property",
       blurb: "For villas and small properties answering everyday guest questions.",
       features: [
-        "Answers from your property profile, in WhatsApp",
+        "Unlimited team members — no per-seat pricing, ever",
+        "WhatsApp, Instagram, Messenger, Telegram and webchat — all channels included",
+        "Answers from your property profile on every channel",
         "Rp50,000 AI credit included, monthly",
         "Booking link and Maps pin inside replies",
         "Shared inbox, your team takes over anytime",
@@ -211,6 +213,19 @@ const en = {
       ],
       footnote: "For Complete, per property; Essential follows the same ladder (save 5, 10 or 15%). Prepaid time already used isn't refundable.",
     },
+  },
+  channels: {
+    titleA: "Every channel,",
+    titleEm: "one inbox.",
+    lede: "sapastay answers where your guests already are messages — and your team takes over from the same shared inbox. Every channel is included in every plan; nothing is unlocked by upgrading.",
+    items: [
+      { name: "WhatsApp", text: "Your usual business number, on the official Cloud API — Meta bills your account directly per message." },
+      { name: "Instagram DM", text: "Connect a professional Instagram account and answer direct messages in your inbox." },
+      { name: "Facebook Messenger", text: "Connect your Facebook Page and handle Messenger conversations in the same inbox." },
+      { name: "Telegram", text: "Let the agent answer private chats from your Telegram bot." },
+      { name: "Webchat", text: "Embed the chat widget on any website; guests talk to the same agent, no new app." },
+      { name: "Unlimited team", text: "Add every member of your front desk — no per-seat pricing, no channel limits, on every plan." },
+    ],
   },
   faq: {
     titleA: "Asked,",
@@ -426,7 +441,7 @@ const id: Dict = {
   pricing: {
     titleA: "Harga sederhana,",
     titleEm: "per properti.",
-    lede: "Satu harga bulanan untuk setiap properti yang Anda sambut. Setiap paket sudah termasuk kredit AI setiap bulan; balasan selebihnya memakai saldo wallet top-up Anda. Biaya pesan WhatsApp dari Meta ditagih Meta langsung ke akun bisnis Anda, tidak pernah muncul di invoice kami.",
+    lede: "Satu harga flat per properti, bukan per kursi. Setiap anggota tim, setiap inbox, dan setiap channel di bawah sudah termasuk sejak paket paling bawah — yang berbeda antar paket hanya jumlah kredit AI termasuk dan koneksi PMS. Balasan selebihnya memakai saldo wallet top-up Anda. Biaya pesan WhatsApp dari Meta ditagih Meta langsung ke akun bisnis Anda, tidak pernah muncul di invoice kami.",
     trialTitle: "Baru di sapastay? Mulai dengan 14 hari gratis",
     trialText: "Setiap trial termasuk kredit AI Rp50.000, jadi tamu Anda mendapat jawaban sungguhan sejak hari pertama. Tanpa kartu kredit untuk mulai, dan satu trial untuk setiap nomor WhatsApp properti. Saat trial selesai, pilih paket untuk melanjutkan; kredit trial yang belum terpakai berakhir bersama trial.",
     trialCta: "Mulai coba gratis",
@@ -436,7 +451,9 @@ const id: Dict = {
       per: "per bulan, per properti",
       blurb: "Untuk villa dan properti kecil yang menjawab pertanyaan tamu sehari-hari.",
       features: [
-        "Jawaban dari profil properti Anda, di WhatsApp",
+        "Anggota tim tanpa batas — tidak ada harga per kursi, selamanya",
+        "WhatsApp, Instagram, Messenger, Telegram, dan webchat — semua channel termasuk",
+        "Jawaban dari profil properti Anda di semua channel",
         "Kredit AI Rp50.000 termasuk, setiap bulan",
         "Link booking dan pin Maps di dalam balasan",
         "Inbox bersama, tim Anda mengambil alih kapan saja",
@@ -476,6 +493,19 @@ const id: Dict = {
       ],
       footnote: "Untuk Lengkap, per properti; Esensial mengikuti tangga yang sama (hemat 5, 10, atau 15%). Masa prepaid yang sudah terpakai tidak dapat dikembalikan.",
     },
+  },
+  channels: {
+    titleA: "Semua channel,",
+    titleEm: "satu inbox.",
+    lede: "sapastay menjawab di tempat tamu Anda sudah biasa mengirim pesan — dan tim Anda mengambil alih dari inbox bersama yang sama. Setiap channel termasuk di semua paket; tidak ada yang dibuka dengan upgrade.",
+    items: [
+      { name: "WhatsApp", text: "Nomor bisnis Anda yang biasa, lewat Cloud API resmi — Meta menagih akun Anda langsung per pesan." },
+      { name: "Instagram DM", text: "Hubungkan akun Instagram profesional dan jawab direct message di inbox Anda." },
+      { name: "Facebook Messenger", text: "Hubungkan Facebook Page Anda dan tangani percakapan Messenger di inbox yang sama." },
+      { name: "Telegram", text: "Biarkan agent menjawab chat pribadi dari bot Telegram Anda." },
+      { name: "Webchat", text: "Pasang widget chat di website mana pun; tamu berbicara dengan agent yang sama, tanpa aplikasi baru." },
+      { name: "Tim tanpa batas", text: "Tambahkan setiap anggota front desk Anda — tanpa harga per kursi, tanpa batas channel, di semua paket." },
+    ],
   },
   faq: {
     titleA: "Ditanya,",
