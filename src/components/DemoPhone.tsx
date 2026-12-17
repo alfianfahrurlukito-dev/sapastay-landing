@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import Logo from "./Logo";
+import StreamingText from "./StreamingText";
 import { useLang } from "./I18n";
 import { DEMO_PROPERTY, TRIAL_DEMO_URL } from "@/lib/site";
 
@@ -34,6 +35,12 @@ export default function DemoPhone() {
     const el = bodyRef.current;
     if (el) el.scrollTo({ top: el.scrollHeight, behavior: still ? "auto" : "smooth" });
   }, [phase, still]);
+
+  // Keep following the thread while a reply streams in, token by token.
+  const scrollToLatest = () => {
+    const el = bodyRef.current;
+    if (el) el.scrollTo({ top: el.scrollHeight, behavior: "auto" });
+  };
 
   // Timeline slots: each guest message is one slot; each sapastay reply
   // is preceded by a "typing" slot.
@@ -71,9 +78,14 @@ export default function DemoPhone() {
   useEffect(() => {
     if (!started || still) return;
     if (phase > slots.length) return;
-    const id = setTimeout(() => setPhase((p) => p + 1), 1400);
+    const slot = slots[phase - 1];
+    let delay = 1000;
+    if (slot?.type === "msg") {
+      delay = conversation[slot.index].from === "sapastay" ? 2000 : 1000;
+    }
+    const id = setTimeout(() => setPhase((p) => p + 1), delay);
     return () => clearTimeout(id);
-  }, [started, still, phase, slots.length]);
+  }, [started, still, phase, slots, conversation]);
 
   return (
     <div className="demo-grid" ref={rootRef}>
@@ -132,7 +144,15 @@ export default function DemoPhone() {
               return (
                 <div className={`bubble ${msg.from === "guest" ? "in" : "out"} pop`} key={`m-${slot.index}`}>
                   {msg.from === "sapastay" && <span className="who">sapastay</span>}
-                  {msg.text}
+                  {msg.from === "sapastay" ? (
+                    <StreamingText
+                      text={msg.text}
+                      active={!still && phase === slotIndex + 1}
+                      onTick={scrollToLatest}
+                    />
+                  ) : (
+                    msg.text
+                  )}
                   {msg.pinAddr && (
                     <span className="pin-chip">
                       <span className="pin-dot" />

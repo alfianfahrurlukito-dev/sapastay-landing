@@ -64,16 +64,16 @@ function IconShield() {
     </svg>
   );
 }
-function IconChatChannel() {
+function IconWhatsApp() {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6.5 5.5 5.5 0 0 1 21.5 12C19 16.5 12 21 12 21z" />
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2.5a9.54 9.54 0 0 0-8.2 14.43L2.5 21.5l4.7-1.3a9.53 9.53 0 1 0 4.84-17.7Zm0 1.75a7.78 7.78 0 0 1 0 15.56 7.75 7.75 0 0 1-3.96-1.08l-.36-.21-2.78.77.75-2.7-.23-.37a7.78 7.78 0 0 1 6.58-11.97Zm-3.2 3.9c-.17 0-.45.06-.68.31-.24.25-.9.88-.9 2.15 0 1.26.92 2.48 1.05 2.65.13.17 1.8 2.86 4.42 3.9 2.17.86 2.61.69 3.08.64.47-.04 1.52-.62 1.74-1.22.22-.6.22-1.12.15-1.22-.06-.1-.24-.17-.5-.3-.27-.13-1.57-.78-1.81-.86-.24-.09-.42-.13-.6.13-.17.25-.68.86-.84 1.04-.15.17-.3.2-.56.06-.27-.13-1.12-.41-2.13-1.31-.79-.7-1.32-1.57-1.47-1.83-.16-.26-.02-.4.11-.52.12-.12.27-.31.4-.47.14-.15.18-.26.27-.43.09-.17.04-.32-.02-.45-.07-.13-.6-1.43-.81-1.96-.22-.52-.44-.45-.6-.45Z" />
     </svg>
   );
 }
 function IconInstagram() {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <rect x="3" y="3" width="18" height="18" rx="5" />
       <circle cx="12" cy="12" r="4" />
       <path d="M17.2 6.8h.01" />
@@ -82,16 +82,15 @@ function IconInstagram() {
 }
 function IconMessenger() {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12 2.5C6.2 2.5 1.8 6.7 1.8 12c0 2.8 1.2 5.3 3.1 7l.1 3.4 3.2-1.8c1.2.3 2.5.5 3.8.5 5.8 0 10.2-4.2 10.2-9.5S17.8 2.5 12 2.5Zm1 12.7-2.6-2.8-5 2.8 5.5-5.8 2.7 2.8 4.9-2.8-5.5 5.8Z" />
     </svg>
   );
 }
 function IconTelegram() {
   return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <path d="m22 2-11 19-4-8z" />
-      <path d="M22 2 7 13" />
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M21.7 3.3c.3-.1.6.2.5.5l-3 14.2c-.1.4-.5.5-.8.3l-4.4-3.2-2.3 2.2c-.3.3-.7.1-.7-.2l-.1-4.6 8.3-7.5c.2-.2-.1-.4-.3-.3l-10 6.2-4.3-1.4c-.5-.2-.5-.8.1-1l16-5.2Z" />
     </svg>
   );
 }
@@ -126,9 +125,24 @@ function IconArrowDown() {
     </svg>
   );
 }
+function IconArrowRight() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M5 12h14M13 6l6 6-6 6" />
+    </svg>
+  );
+}
 
 const STEP_ICONS = [IconChat, IconBook, IconHand];
-const CHANNEL_ICONS = [IconChatChannel, IconInstagram, IconMessenger, IconTelegram, IconGlobe, IconUsers];
+const CHANNEL_ICONS = [IconWhatsApp, IconInstagram, IconMessenger, IconTelegram, IconGlobe, IconUsers];
+const INTEGRATION_LOGOS = [
+  { name: "WhatsApp", Icon: IconWhatsApp },
+  { name: "Instagram", Icon: IconInstagram },
+  { name: "Messenger", Icon: IconMessenger },
+  { name: "Telegram", Icon: IconTelegram },
+  { name: "Webchat", Icon: IconGlobe },
+  { name: "Google Maps", Icon: IconPin },
+];
 
 export default function Home() {
   const { t, lang } = useLang();
@@ -158,8 +172,13 @@ export default function Home() {
             <a className="btn btn--ghost btn--signin" href={PORTAL_LOGIN_URL}>
               {t.nav.signIn}
             </a>
-            <a className="btn btn--primary btn--nav" href={SIGNUP_URL}>
-              {t.nav.signUp}
+            <a
+              className="btn btn--coral btn--nav btn--try"
+              href={TRIAL_DEMO_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {t.nav.tryNow} <IconArrowRight />
             </a>
           </div>
         </div>
@@ -188,8 +207,8 @@ export default function Home() {
                 {t.hero.sub}
               </p>
               <div className="hero-ctas hero-rise" style={{ animationDelay: ".35s" }}>
-                <a className="btn btn--primary" href={TRIAL_DEMO_URL} target="_blank" rel="noopener noreferrer">
-                  {t.hero.ctaDemo}
+                <a className="btn btn--coral btn--try" href={TRIAL_DEMO_URL} target="_blank" rel="noopener noreferrer">
+                  {t.hero.ctaTry} <IconArrowRight />
                 </a>
                 <a className="btn btn--quiet" href="#how">
                   {t.hero.ctaHow} <IconArrowDown />
@@ -296,6 +315,7 @@ export default function Home() {
         <section className="section" id="features">
           <div className="wrap">
             <Reveal>
+              <p className="section-eyebrow">{t.features.eyebrow}</p>
               <h2 className="section-title">
                 {t.features.titleA} <em>{t.features.titleEm}</em>
               </h2>
@@ -496,6 +516,18 @@ export default function Home() {
               </h2>
               <p className="section-lede">{t.channels.lede}</p>
             </Reveal>
+            <Reveal delay={80}>
+              <div className="integration-strip">
+                <span className="integration-label">{t.channels.logosLabel}</span>
+                <ul className="integration-logos">
+                  {INTEGRATION_LOGOS.map(({ name, Icon }) => (
+                    <li key={name}>
+                      <Icon /> {name}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </Reveal>
             <div className="channels-grid">
               {t.channels.items.map((item, i) => {
                 const Icon = CHANNEL_ICONS[i];
@@ -553,8 +585,10 @@ export default function Home() {
                 </h2>
                 <p>{t.cta.text}</p>
                 <div className="final-ctas">
-                  <a className="btn btn--coral" href={SIGNUP_URL}>{t.cta.primary}</a>
-                  <a className="btn btn--ghost-light" href="#how">{t.cta.secondary}</a>
+                  <a className="btn btn--coral btn--try" href={TRIAL_DEMO_URL} target="_blank" rel="noopener noreferrer">
+                    {t.cta.primary} <IconArrowRight />
+                  </a>
+                  <a className="btn btn--ghost-light" href={SIGNUP_URL}>{t.cta.secondary}</a>
                 </div>
                 <p className="final-try">
                   {t.hero.trialNumberLabel}{" "}
