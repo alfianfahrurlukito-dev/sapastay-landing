@@ -20,10 +20,9 @@ const en = {
     ctaTry: "Try now",
     ctaHow: "See how it works",
     trialNote: "14 days free, including Rp50,000 AI credit. No credit card required.",
-    trialNumberLabel: "Try it now on WhatsApp:",
-    trialNumber: "+1 555-612-6912",
-    trialNumberNote:
-      "Message this number as a guest and sapastay answers live — the property behind it is a demo, so ask about prices, check-in or directions.",
+    trialCta: "Chat on WhatsApp",
+    trialCtaNote:
+      "Message the demo property as a guest — sapastay answers live. Ask about prices, check-in or directions.",
     points: [
       "Answers from your profile, never invented",
       "A person takes over whenever asked",
@@ -80,9 +79,9 @@ const en = {
     headerSub: "online · assisted by sapastay",
     aria: "Live chat demo: a guest asks about the nightly price, how to book, and the location, and sapastay streams each answer live.",
     note: "Every answer is written from the property’s own profile, never invented. When something is outside that profile, sapastay brings your team in.",
-    liveLabel: "Try it for real on WhatsApp:",
+    liveLabel: "Try it for real on WhatsApp",
     liveNote:
-      "Chat with the demo property at {number} — same answers, live, from a phone in your pocket. No sign-up needed to look around.",
+      "Chat with the demo property — same answers, live, from a phone in your pocket. No sign-up needed to look around.",
     bullets: [
       "Live prices from the Google listing",
       "Booking at the best available price",
@@ -243,7 +242,7 @@ const en = {
     titleEm: "answered",
     lede: "The questions owners ask us most, answered the way sapastay would: plainly, and without guessing.",
     sideTitle: "Still curious?",
-    sideText: "The fastest way to understand sapastay is to watch it answer a guest — right in WhatsApp, at {number}.",
+    sideText: "The fastest way to understand sapastay is to watch it answer a guest — right in WhatsApp.",
     items: [
       {
         q: "Does sapastay replace my front desk team?",
@@ -275,12 +274,12 @@ const en = {
     titleA: "Give every guest a",
     titleEm: "warm welcome.",
     text: "Start with a conversation. sapastay handles the everyday questions on WhatsApp, your team handles the moments guests will remember.",
-    primary: "Try now",
+    primary: "Chat on WhatsApp",
     secondary: "Start your free trial",
   },
   footer: {
     fine: "sapastay · WhatsApp answers for boutique hotels, villas & resorts.",
-    trialLabel: "Try sapastay as a guest on WhatsApp:",
+    trialLabel: "Try sapastay as a guest on WhatsApp",
   },
   login: {
     title: "Owner sign-in is coming soon",
@@ -312,10 +311,9 @@ const id: Dict = {
     ctaTry: "Coba sekarang",
     ctaHow: "Lihat cara kerjanya",
     trialNote: "Gratis 14 hari, termasuk kredit AI Rp50.000. Tanpa kartu kredit.",
-    trialNumberLabel: "Coba langsung di WhatsApp:",
-    trialNumber: "+1 555-612-6912",
-    trialNumberNote:
-      "Kirim pesan ke nomor ini sebagai tamu dan sapastay membalas secara live — properti di baliknya adalah demo, jadi tanyakan soal harga, check-in, atau arah lokasi.",
+    trialCta: "Coba WhatsApp langsung",
+    trialCtaNote:
+      "Kirim pesan ke properti demo sebagai tamu — sapastay membalas secara live. Tanyakan soal harga, check-in, atau arah lokasi.",
     points: [
       "Jawaban dari profil Anda, tidak pernah mengarang",
       "Manusia mengambil alih kapan pun diminta",
@@ -372,9 +370,9 @@ const id: Dict = {
     headerSub: "online · dibantu sapastay",
     aria: "Demo live chat: tamu bertanya soal harga per malam, cara booking, dan lokasi, dan sapastay mengetik setiap jawaban secara live.",
     note: "Setiap jawaban ditulis dari profil properti itu sendiri, tidak pernah dikarang. Jika ada hal di luar profil, sapastay menghadirkan tim Anda.",
-    liveLabel: "Coba sungguhan di WhatsApp:",
+    liveLabel: "Coba sungguhan di WhatsApp",
     liveNote:
-      "Ngobrol dengan properti demo di {number} — jawaban yang sama, live, dari ponsel di saku Anda. Tanpa daftar untuk sekadar melihat.",
+      "Ngobrol dengan properti demo — jawaban yang sama, live, dari ponsel di saku Anda. Tanpa daftar untuk sekadar melihat.",
     bullets: [
       "Harga live dari listing Google",
       "Booking dengan harga terbaik yang tersedia",
@@ -535,7 +533,7 @@ const id: Dict = {
     titleEm: "dijawab",
     lede: "Pertanyaan yang paling sering diajukan pemilik kepada kami, dijawab seperti sapastay: lugas, dan tanpa menebak.",
     sideTitle: "Masih penasaran?",
-    sideText: "Cara tercepat memahami sapastay adalah melihatnya menjawab tamu — langsung di WhatsApp, di {number}.",
+    sideText: "Cara tercepat memahami sapastay adalah melihatnya menjawab tamu — langsung di WhatsApp.",
     items: [
       {
         q: "Apakah sapastay menggantikan tim front desk kami?",
@@ -567,12 +565,12 @@ const id: Dict = {
     titleA: "Beri setiap tamu",
     titleEm: "sambutan hangat.",
     text: "Mulai dari sebuah percakapan. sapastay menangani pertanyaan sehari-hari di WhatsApp, tim Anda menangani momen yang akan diingat tamu.",
-    primary: "Coba sekarang",
+    primary: "Coba WhatsApp langsung",
     secondary: "Mulai coba gratis 14 hari",
   },
   footer: {
     fine: "sapastay · Jawaban WhatsApp untuk hotel butik, villa & resor.",
-    trialLabel: "Coba sapastay sebagai tamu di WhatsApp:",
+    trialLabel: "Coba sapastay sebagai tamu di WhatsApp",
   },
   login: {
     title: "Masuk pemilik segera hadir",

@@ -101,10 +101,15 @@ section[id] { scroll-margin-top: 92px; }
   cursor: pointer;
   transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
+.btn svg { width: 17px; height: 17px; flex: none; }
 .btn--primary { background: var(--forest); color: #fff; }
 .btn--primary:hover { background: var(--forest-deep); }
 .btn--coral { background: var(--terracotta); color: #fff; }
 .btn--coral:hover { background: #a93a0a; }
+/* WhatsApp action: the number is never printed, a brand button stands in. */
+.btn--wa { background: var(--forest); color: #fff; }
+.btn--wa:hover { background: var(--forest-deep); }
+.btn--wa-sm { padding: 10px 20px; font-size: 14px; }
 /* Prominent Try Now action: arrow leans forward on hover, motion kept quiet. */
 .btn--try svg { width: 17px; height: 17px; transition: transform 0.2s ease; }
 .btn--try:hover svg { transform: translateX(3px); }
@@ -215,23 +220,10 @@ section[id] { scroll-margin-top: 92px; }
 .hero-trial { font-size: 13px; font-weight: 500; color: var(--ink-soft); margin: 0 0 14px; }
 .hero-trial a { color: var(--terracotta); text-decoration: none; border-bottom: 1px solid var(--coral); }
 .hero-trial a:hover { color: var(--forest); border-color: var(--forest); }
-/* Plain-printed testing number: prospective guests can dial it straight from the hero. */
+/* Live WhatsApp button in the hero: opens the guest demo chat. */
 .hero-try { margin: 0 0 26px; }
-.hero-try-label {
-  display: block;
-  font-size: 11px; font-weight: 700; letter-spacing: 0.13em; text-transform: uppercase;
-  color: var(--sage);
-  margin: 0 0 4px;
-}
-.hero-try-number {
-  font-family: var(--font-display), Georgia, serif;
-  font-size: clamp(26px, 3vw, 32px); font-weight: 600; letter-spacing: -0.01em;
-  color: var(--forest);
-  text-decoration: none;
-  font-variant-numeric: tabular-nums;
-}
-.hero-try-number:hover { color: var(--terracotta); }
-.hero-try-note { margin: 6px 0 0; font-size: 13.5px; line-height: 1.6; color: var(--ink-soft); max-width: 48ch; }
+.hero-try .btn { margin-bottom: 10px; }
+.hero-try-note { margin: 0; font-size: 13.5px; line-height: 1.6; color: var(--ink-soft); max-width: 48ch; }
 .hero-points {
   list-style: none; margin: 0; padding: 20px 0 0;
   border-top: 1px solid var(--line);
@@ -449,17 +441,9 @@ a.cta-chip { text-decoration: none; }
 .demo-live-label {
   font-size: 11px; font-weight: 700; letter-spacing: 0.13em; text-transform: uppercase;
   color: var(--sage);
-  margin: 0 0 4px;
+  margin: 0 0 10px;
 }
-.demo-live-number {
-  font-family: var(--font-display), Georgia, serif;
-  font-size: 28px; font-weight: 600; letter-spacing: -0.01em;
-  color: var(--forest);
-  text-decoration: none;
-  font-variant-numeric: tabular-nums;
-}
-.demo-live-number:hover { color: var(--terracotta); }
-.demo-live-note { margin: 8px 0 0; color: var(--ink-soft); font-size: 14.5px; line-height: 1.65; max-width: 46ch; }
+.demo-live-note { margin: 10px 0 0; color: var(--ink-soft); font-size: 14.5px; line-height: 1.65; max-width: 46ch; }
 .phone--demo { max-width: 372px; margin: 0 auto; width: 100%; }
 
 /* ---------------- Features bento ---------------- */
@@ -735,16 +719,6 @@ a.cta-chip { text-decoration: none; }
 .final-cta h2 em { color: var(--coral); }
 .final-cta p { color: #cfe0d4; font-size: 17px; max-width: 50ch; margin: 0 auto 32px; }
 .final-ctas { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
-.final-try { margin: 22px auto 0; font-size: 13.5px; color: #cfe0d4; }
-.final-try-number {
-  font-family: var(--font-display), Georgia, serif;
-  font-size: 19px; font-weight: 600; letter-spacing: 0;
-  color: var(--cream);
-  text-decoration: none;
-  border-bottom: 1px solid var(--coral);
-  font-variant-numeric: tabular-nums;
-}
-.final-try-number:hover { color: var(--coral); }
 
 /* ---------------- Footer ---------------- */
 .site-footer { border-top: 1px solid var(--line); padding: 54px 0 42px; margin-top: 8px; }
@@ -756,19 +730,12 @@ a.cta-chip { text-decoration: none; }
   color: var(--terracotta); text-decoration: none;
 }
 .footer-brand p a:hover { color: var(--forest); }
-.footer-brand p.footer-trial {
-  font-family: var(--font-sans), system-ui, sans-serif;
-  font-style: normal;
+.footer-trial {
+  margin: 14px 0 0;
+  display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px;
   font-size: 14px;
   color: var(--ink-soft);
 }
-.footer-brand p.footer-trial a {
-  font-family: var(--font-display), Georgia, serif;
-  font-size: 17px; font-weight: 600; letter-spacing: 0;
-  color: var(--forest);
-  font-variant-numeric: tabular-nums;
-}
-.footer-brand p.footer-trial a:hover { color: var(--terracotta); }
 .footer-links { display: flex; gap: 24px; flex-wrap: wrap; padding-top: 6px; }
 .footer-links a { color: var(--ink-soft); text-decoration: none; font-weight: 600; font-size: 14.5px; }
 .footer-links a:hover { color: var(--forest); }

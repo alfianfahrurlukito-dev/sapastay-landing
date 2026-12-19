@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Logo from "./Logo";
 import StreamingText from "./StreamingText";
+import WhatsAppIcon from "./WhatsAppIcon";
 import { useLang } from "./I18n";
 import { DEMO_PROPERTY, TRIAL_DEMO_URL } from "@/lib/site";
 
@@ -26,9 +27,6 @@ export default function DemoPhone() {
   const [started, setStarted] = useState(false);
   const bodyRef = useRef<HTMLDivElement>(null);
   const rootRef = useRef<HTMLDivElement>(null);
-
-  const withDemoNumber = (template: string, number: string) =>
-    template.replace("{number}", number);
 
   // Scroll the fixed-height chat to the newest bubble, like WhatsApp.
   useEffect(() => {
@@ -102,16 +100,14 @@ export default function DemoPhone() {
         <div className="demo-live">
           <p className="demo-live-label">{t.demo.liveLabel}</p>
           <a
-            className="demo-live-number"
+            className="btn btn--wa btn--wa-sm"
             href={TRIAL_DEMO_URL}
             target="_blank"
             rel="noopener noreferrer"
           >
-            {t.hero.trialNumber}
+            <WhatsAppIcon /> {t.hero.trialCta}
           </a>
-          <p className="demo-live-note">
-            {withDemoNumber(t.demo.liveNote, t.hero.trialNumber)}
-          </p>
+          <p className="demo-live-note">{t.demo.liveNote}</p>
         </div>
       </div>
 

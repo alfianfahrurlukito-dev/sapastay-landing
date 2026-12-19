@@ -1,17 +1,12 @@
 /**
  * Site-wide constants.
  *
- * TRIAL_WHATSAPP_NUMBER: the public testing number prospects message to try
- * sapastay as a guest. The visible number shown on the landing page comes
- * from the i18n dictionaries (dict[lang].trialNumber) so EN/ID read local;
- * keep the digits here in sync with them.
- *
- * TRIAL_DEMO_URL: "Try the live demo" CTAs open this wa.me deep link with a
- * prefilled guest greeting, so prospects land in a real conversation.
+ * TRIAL_DEMO_URL: every "try it" CTA opens this wa.me deep link with the
+ * guest greeting "Hallo" prefilled. The number itself is never printed on the
+ * page — the landing only shows WhatsApp buttons — so keep the digits here
+ * and out of the i18n dictionaries.
  */
-export const TRIAL_WHATSAPP_NUMBER = "+1 555-612-6912";
-export const TRIAL_DEMO_URL =
-  "https://wa.me/15556126912?text=Hi%2C%20I%27d%20like%20to%20try%20sapastay%20as%20a%20guest.";
+export const TRIAL_DEMO_URL = "https://wa.me/15556126912?text=Hallo";
 
 /**
  * Where conversion CTAs go: hotel self sign-up on the app subdomain. Sign-up
