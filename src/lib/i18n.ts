@@ -17,12 +17,8 @@ const en = {
     titleA: "Warm welcomes,",
     titleEm: "every stay.",
     sub: "sapastay answers your guests on WhatsApp, from your own property details: directions, facilities, policies and your booking link. And the moment a human is needed, your team takes over.",
-    ctaTry: "Try now",
-    ctaHow: "See how it works",
-    trialNote: "14 days free, including Rp50,000 AI credit. No credit card required.",
+    ctaTrial: "14-day trial",
     trialCta: "Chat on WhatsApp",
-    trialCtaNote:
-      "Message the demo property as a guest — sapastay answers live. Ask about prices, check-in or directions.",
     points: [
       "Answers from your profile, never invented",
       "A person takes over whenever asked",
@@ -308,12 +304,8 @@ const id: Dict = {
     titleA: "Sambutan hangat,",
     titleEm: "di setiap inap.",
     sub: "sapastay menjawab tamu Anda di WhatsApp, dari detail properti Anda sendiri: petunjuk lokasi, fasilitas, kebijakan, dan link booking Anda. Begitu tamu butuh manusia, tim Anda yang mengambil alih.",
-    ctaTry: "Coba sekarang",
-    ctaHow: "Lihat cara kerjanya",
-    trialNote: "Gratis 14 hari, termasuk kredit AI Rp50.000. Tanpa kartu kredit.",
-    trialCta: "Coba WhatsApp langsung",
-    trialCtaNote:
-      "Kirim pesan ke properti demo sebagai tamu — sapastay membalas secara live. Tanyakan soal harga, check-in, atau arah lokasi.",
+    ctaTrial: "Trial 14 Hari",
+    trialCta: "Coba di WhatsApp",
     points: [
       "Jawaban dari profil Anda, tidak pernah mengarang",
       "Manusia mengambil alih kapan pun diminta",

@@ -107,13 +107,6 @@ function IconCheck() {
     </svg>
   );
 }
-function IconArrowDown() {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <path d="M12 5v14M6 13l6 6 6-6" />
-    </svg>
-  );
-}
 function IconArrowRight() {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -196,27 +189,10 @@ export default function Home() {
                 {t.hero.sub}
               </p>
               <div className="hero-ctas hero-rise" style={{ animationDelay: ".35s" }}>
-                <a className="btn btn--coral btn--try" href={TRIAL_DEMO_URL} target="_blank" rel="noopener noreferrer">
-                  {t.hero.ctaTry} <IconArrowRight />
-                </a>
-                <a className="btn btn--quiet" href="#how">
-                  {t.hero.ctaHow} <IconArrowDown />
-                </a>
-              </div>
-              <p className="hero-trial hero-rise" style={{ animationDelay: ".4s" }}>
-                {t.hero.trialNote}{" "}
-                <a href={SIGNUP_URL}>{t.nav.signUp}</a>
-              </p>
-              <div className="hero-try hero-rise" style={{ animationDelay: ".42s" }}>
-                <a
-                  className="btn btn--wa btn--wa-sm"
-                  href={TRIAL_DEMO_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
+                <a className="btn btn--coral" href={TRIAL_DEMO_URL} target="_blank" rel="noopener noreferrer">
                   <WhatsAppIcon /> {t.hero.trialCta}
                 </a>
-                <p className="hero-try-note">{t.hero.trialCtaNote}</p>
+                <a className="btn btn--ghost" href={SIGNUP_URL}>{t.hero.ctaTrial}</a>
               </div>
               <ul className="hero-points hero-rise" style={{ animationDelay: ".45s" }}>
                 {t.hero.points.map((point) => (
